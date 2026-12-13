@@ -511,8 +511,8 @@
     },
     {
       "id": 101,
-      "title": "Upload!",
-      "content": "Stand in the campfire and select Camera > VRCive Panorama. If you're on Quest or Desktop then drink"
+      "title": "Drone Selfie!",
+      "content": "You have 1 minute to take a close-up of your avatar's face using the Camera Drone, drink if you can't or fail"
     },
     {
       "id": 102,
@@ -3553,6 +3553,36 @@
       "id": 709,
       "title": "Gemme-who?",
       "content": "Everyone who uses Gemini drinks"
+    },
+    {
+      "id": 710,
+      "title": "Was it worth it?",
+      "content": "Everyone with a Steam Frame drinks"
+    },
+    {
+      "id": 711,
+      "title": "Gobbo",
+      "content": "For the next round, you are Gobbo the goblin..."
+    },
+    {
+      "id": 712,
+      "title": "VBux?",
+      "content": "Drink if you've ever purchased VRChat Credits"
+    },
+    {
+      "id": 713,
+      "title": "He's gaming",
+      "content": "Drink for every $10+ Steam purchase you've made this year"
+    },
+    {
+      "id": 714,
+      "title": "Spit it out",
+      "content": "Share your most embarrassing AI use, drink if you don't have any or won't share"
+    },
+    {
+      "id": 715,
+      "title": "|-|/-\\(|<3|2",
+      "content": "Play a round of (https://daviderbb.github.io/Terminle) - give out a drink for every question you get right"
     }
   ]
 }
