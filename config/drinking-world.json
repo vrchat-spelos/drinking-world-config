@@ -1047,7 +1047,7 @@
     {
       "id": 208,
       "title": "Seriously",
-      "content": "Tell us what's wrong with you? Take a shot."
+      "content": "Tell us what's wrong with you? Take a shot..."
     },
     {
       "id": 209,
@@ -2317,7 +2317,7 @@
     {
       "id": 462,
       "title": "Seven",
-      "content": "Go clockwise counting up from 1, but no player can say a multiple of 7 or a number with 7 in it. Instead, they must say \"drink\". When a player says \"drink\" the direction changes. The first player to mess up must drink."
+      "content": "Go clockwise counting up from 1, but no player can say a multiple of 7 or a number with 7 in it. Instead, they must say \"drink\". When a player says \"drink\" the direction changes. The first player to mess up must drink!"
     },
     {
       "id": 463,
@@ -2727,7 +2727,7 @@
     {
       "id": 544,
       "title": "Hey, you!",
-      "content": "You can choose to either drink twice, or ask someone else to drink thrice. If they refuse, you must both drink once each."
+      "content": "You can choose to either drink twice, or ask someone else to drink thrice. If they refuse, you must both drink once each..."
     },
     {
       "id": 545,
@@ -3367,7 +3367,7 @@
     {
       "id": 672,
       "title": "Get out! also pls no ban",
-      "content": "Take 5 shots if you're an employee of VRChat Inc."
+      "content": "Take 5 shots if you're an employee of VRChat Inc.!"
     },
     {
       "id": 673,
@@ -3533,6 +3533,26 @@
       "id": 705,
       "title": "Most Embarrassing Moment",
       "content": "Tell the group about an embarrassing moment you've had. Anyone who laughs at your story drinks; if no one laughs, you drink"
+    },
+    {
+      "id": 706,
+      "title": "NO AI?",
+      "content": "Drink if you are against generative AI"
+    },
+    {
+      "id": 707,
+      "title": "Chat, is that real?",
+      "content": "Everyone who uses ChatGPT drinks"
+    },
+    {
+      "id": 708,
+      "title": "Claude did...",
+      "content": "Everyone who uses Claude drinks"
+    },
+    {
+      "id": 709,
+      "title": "Gemme-who?",
+      "content": "Everyone who uses Gemini drinks"
     }
   ]
 }
