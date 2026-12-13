@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vrchat-spelos.github.io/drinking-world-config/source.schema.json",
+  "title": "Drinking World config source",
+  "description": "config/drinking-world.json, the file people edit. The build turns it into drinking-world.json for the world.",
+  "type": "object",
+  "required": ["InspectorUsernames", "Cards"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "InspectorUsernames": {
+      "description": "VRChat display names that see the in-world debug panel.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 64 }
+    },
+    "Cards": {
+      "description": "Every card ever added, in ID order. Add new cards at the end; retire a card instead of deleting it.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/card" }
+    }
+  },
+  "$defs": {
+    "card": {
+      "type": "object",
+      "required": ["id", "title", "content"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "The card's permanent ID: its position in the list, from 0.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "title": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "content": { "type": "string", "minLength": 1, "maxLength": 400 },
+        "retired": {
+          "description": "True takes the card out of play but keeps its ID. Leave it out otherwise.",
+          "const": true
+        }
+      }
+    }
+  }
+}

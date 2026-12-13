@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drinking World config</title>
+<style>
+  :root {
+    --bg: #16161a; --panel: #1f1f25; --line: #33333d; --text: #e8e8ee; --muted: #9a9aa8;
+    --accent: #e0a63a; --error: #ff6b6b; --warning: #f0c05a; --info: #7fb2ff; --ok: #6fd08c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: var(--bg); color: var(--text);
+         display: flex; flex-direction: column; height: 100vh; }
+  header { display: flex; gap: 12px; align-items: center; padding: 8px 14px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  header h1 { font-size: 15px; margin: 0; }
+  header .path { color: var(--muted); font-size: 12px; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #status { font-size: 13px; }
+  #status.dirty { color: var(--accent); } #status.saved { color: var(--ok); } #status.bad { color: var(--error); }
+  button { background: #2c2c35; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; cursor: pointer; font: inherit; }
+  button:hover:not(:disabled) { border-color: var(--accent); }
+  button:disabled { opacity: .45; cursor: default; }
+  button.primary { background: var(--accent); color: #1a1405; border-color: var(--accent); font-weight: 600; }
+  main { display: grid; grid-template-columns: 340px 1fr 360px; min-height: 0; flex: 1; }
+  aside, section { min-height: 0; overflow: auto; }
+  #sidebar { border-right: 1px solid var(--line); display: flex; flex-direction: column; overflow: hidden; }
+  .filters { padding: 10px; display: grid; gap: 6px; border-bottom: 1px solid var(--line); }
+  input[type=search], input[type=text], textarea, select {
+    width: 100%; background: #121216; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; font: inherit; }
+  textarea { resize: vertical; min-height: 120px; }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: var(--accent); }
+  #list { overflow: auto; flex: 1; }
+  .row { display: grid; grid-template-columns: 44px 1fr 14px; gap: 6px; padding: 6px 10px; cursor: pointer; border-bottom: 1px solid #23232a; }
+  .row:hover { background: #24242c; }
+  .row.selected { background: #2e2a20; }
+  .row .id { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .row .text { overflow: hidden; }
+  .row .t { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .row .c { color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .row.retired .t, .row.retired .c { text-decoration: line-through; opacity: .6; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; margin-top: 5px; }
+  .dot.error { background: var(--error); } .dot.warning { background: var(--warning); }
+  .count { color: var(--muted); font-size: 12px; padding: 6px 10px; border-top: 1px solid var(--line); }
+  #editor { padding: 18px 22px; display: grid; gap: 14px; align-content: start; }
+  #editor h2 { margin: 0; font-size: 16px; display: flex; gap: 10px; align-items: baseline; }
+  #editor h2 small { color: var(--muted); font-weight: normal; font-size: 12px; }
+  label.field { display: grid; gap: 4px; }
+  label.field .meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; }
+  .over { color: var(--error) !important; }
+  .check { display: flex; gap: 8px; align-items: center; }
+  .card-issues { display: grid; gap: 4px; }
+  .issue { font-size: 13px; padding: 5px 8px; border-left: 3px solid; background: #1b1b21; border-radius: 0 4px 4px 0; }
+  .issue.error { border-color: var(--error); } .issue.warning { border-color: var(--warning); } .issue.info { border-color: var(--info); }
+  .issue.clickable { cursor: pointer; } .issue.clickable:hover { background: #24242c; }
+  .preview-wrap { display: grid; gap: 6px; }
+  .preview-wrap .note { color: var(--muted); font-size: 12px; }
+  /* Roughly the in-world card: both texts use Best Fit, shrinking until they fit their box. */
+  .preview { width: 420px; height: 300px; background: #f4efe4; color: #1b1b1b; border-radius: 14px; padding: 18px 22px;
+             display: grid; grid-template-rows: 32% 1fr; gap: 8px; box-shadow: 0 6px 24px #0008; }
+  .preview .fit { overflow: hidden; display: flex; justify-content: center; text-align: center; word-wrap: break-word; }
+  .preview .p-title { align-items: center; font-weight: 700; }
+  .preview .p-content { align-items: flex-start; }
+  .preview .fit span { max-width: 100%; }
+  #right { border-left: 1px solid var(--line); padding: 12px; display: grid; gap: 16px; align-content: start; }
+  #right h3 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  #issues { display: grid; gap: 4px; }
+  .empty { color: var(--muted); font-size: 13px; }
+  .banner { padding: 12px 16px; background: #3a1c1c; border-bottom: 1px solid var(--error); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Drinking World config</h1>
+  <span class="path" id="path"></span>
+  <span id="status"></span>
+  <button id="add" title="Add a card at the end of the list">Add card</button>
+  <button id="reload" title="Load the file from disk again">Reload</button>
+  <button id="save" class="primary" title="Ctrl+S">Save</button>
+</header>
+<main>
+  <aside id="sidebar">
+    <div class="filters">
+      <input type="search" id="search" placeholder="Search title, text or ID">
+      <select id="filter">
+        <option value="all">All cards</option>
+        <option value="play">In play</option>
+        <option value="retired">Retired</option>
+        <option value="problems">With problems</option>
+      </select>
+    </div>
+    <div id="list"></div>
+    <div class="count" id="count"></div>
+  </aside>
+  <section id="editor"></section>
+  <aside id="right">
+    <div>
+      <h3>Problems</h3>
+      <div id="issues"></div>
+    </div>
+    <div>
+      <h3>Inspectors</h3>
+      <label class="field">
+        <span class="meta"><span>VRChat display names that see the debug panel, one per line</span></span>
+        <textarea id="inspectors" rows="4" style="min-height: 70px"></textarea>
+      </label>
+    </div>
+  </aside>
+</main>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const HEADERS = { "Content-Type": "application/json", "X-Drinking-Config": "1" };
+
+let config = null;          // { $schema, InspectorUsernames, Cards }
+let hash = "";              // the file's hash when loaded, so a save never overwrites someone else's change
+let limits = { title: 60, content: 400 };
+let issues = [];
+let selected = 0;
+let loadedCount = 0;        // cards added after this may still be removed again before saving
+let dirty = false;
+let checkTimer = 0;
+
+async function load() {
+  const response = await fetch("/api/config");
+  const data = await response.json();
+  $("path").textContent = data.path + (data.comparedWith ? "  (compared with " + data.comparedWith + ")" : "");
+  limits = data.limits;
+  hash = data.hash;
+  try {
+    config = JSON.parse(data.text);
+  } catch (e) {
+    config = null;
+  }
+  issues = data.issues;
+  document.querySelector(".banner")?.remove();
+  if (!config || !Array.isArray(config.Cards) || !Array.isArray(config.InspectorUsernames)) {
+    const banner = document.createElement("div");
+    banner.className = "banner";
+    banner.textContent = "The file can't be edited here until it matches the schema. Fix the problems on the right by hand, then Reload.";
+    document.body.prepend(banner);
+    config = { InspectorUsernames: [], Cards: [] };
+  }
+  loadedCount = config.Cards.length;
+  selected = Math.min(selected, Math.max(0, config.Cards.length - 1));
+  setDirty(false);
+  $("inspectors").value = config.InspectorUsernames.join("\n");
+  renderAll();
+}
+
+function setDirty(value, text) {
+  dirty = value;
+  const status = $("status");
+  status.className = value ? "dirty" : (text ? "saved" : "");
+  status.textContent = text || (value ? "Unsaved changes" : "");
+}
+
+function changed() {
+  setDirty(true);
+  clearTimeout(checkTimer);
+  checkTimer = setTimeout(check, 350);
+}
+
+async function check() {
+  const response = await fetch("/api/check", { method: "POST", headers: HEADERS, body: JSON.stringify(config) });
+  issues = (await response.json()).issues;
+  renderList();
+  renderIssues();
+  renderCardIssues();
+}
+
+async function save() {
+  clearTimeout(checkTimer);
+  const response = await fetch("/api/config", { method: "PUT", headers: HEADERS, body: JSON.stringify({ hash, config }) });
+  const data = await response.json();
+  if (data.issues) { issues = data.issues; }
+  if (data.saved) {
+    hash = data.hash;
+    loadedCount = config.Cards.length;
+    const errors = issues.filter((i) => i.severity === "error").length;
+    setDirty(false, errors ? "Saved, with " + errors + " error(s) CI will reject" : "Saved");
+    if (errors) { $("status").className = "bad"; }
+  } else {
+    $("status").className = "bad";
+    $("status").textContent = "Not saved: " + data.reason;
+  }
+  renderAll();
+}
+
+function cardIssues(id) { return issues.filter((i) => i.cardId === id); }
+
+function worst(list) {
+  if (list.some((i) => i.severity === "error")) { return "error"; }
+  if (list.some((i) => i.severity === "warning")) { return "warning"; }
+  return "";
+}
+
+function visibleCards() {
+  const query = $("search").value.trim().toLowerCase();
+  const filter = $("filter").value;
+  return config.Cards.filter((card, index) => {
+    if (filter === "play" && card.retired) { return false; }
+    if (filter === "retired" && !card.retired) { return false; }
+    if (filter === "problems" && !worst(cardIssues(index))) { return false; }
+    if (!query) { return true; }
+    return String(index) === query
+      || (card.title || "").toLowerCase().includes(query)
+      || (card.content || "").toLowerCase().includes(query);
+  });
+}
+
+function renderList() {
+  const list = $("list");
+  const scroll = list.scrollTop;
+  list.replaceChildren();
+  const cards = visibleCards();
+  for (const card of cards) {
+    const index = config.Cards.indexOf(card);
+    const row = document.createElement("div");
+    row.className = "row" + (index === selected ? " selected" : "") + (card.retired ? " retired" : "");
+    row.innerHTML = '<span class="id"></span><span class="text"><div class="t"></div><div class="c"></div></span><span class="dot"></span>';
+    row.querySelector(".id").textContent = "#" + index;
+    row.querySelector(".t").textContent = card.title || "(no title)";
+    row.querySelector(".c").textContent = card.content || "(no text)";
+    const level = worst(cardIssues(index));
+    if (level) { row.querySelector(".dot").classList.add(level); }
+    row.onclick = () => select(index);
+    list.append(row);
+  }
+  list.scrollTop = scroll;
+  const retired = config.Cards.filter((c) => c.retired).length;
+  $("count").textContent = cards.length + " shown · " + config.Cards.length + " cards, " + retired + " retired";
+}
+
+function select(index) {
+  selected = index;
+  renderList();
+  renderEditor();
+  const row = $("list").querySelector(".row.selected");
+  if (row) { row.scrollIntoView({ block: "nearest" }); }
+}
+
+function renderEditor() {
+  const editor = $("editor");
+  editor.replaceChildren();
+  const card = config.Cards[selected];
+  if (!card) {
+    editor.innerHTML = '<p class="empty">No card selected.</p>';
+    return;
+  }
+  editor.innerHTML = `
+    <h2>Card <span id="e-id"></span> <small id="e-state"></small></h2>
+    <label class="field"><span class="meta"><span>Title</span><span id="title-count"></span></span>
+      <input type="text" id="e-title"></label>
+    <label class="field"><span class="meta"><span>Text</span><span id="content-count"></span></span>
+      <textarea id="e-content" rows="5"></textarea></label>
+    <label class="check"><input type="checkbox" id="e-retired"> Retired: out of play, but keeps its ID</label>
+    <div class="card-issues" id="card-issues"></div>
+    <div id="e-actions"></div>
+    <div class="preview-wrap">
+      <div class="preview"><div class="fit p-title"><span id="p-title"></span></div><div class="fit p-content"><span id="p-content"></span></div></div>
+      <span class="note">Approximate preview. In the world both texts shrink to fit, so long text gets small rather than cut off.</span>
+    </div>`;
+  $("e-id").textContent = "#" + selected;
+  $("e-title").value = card.title || "";
+  $("e-content").value = card.content || "";
+  $("e-retired").checked = !!card.retired;
+  $("e-title").oninput = (e) => { card.title = e.target.value; updateCard(); };
+  $("e-content").oninput = (e) => { card.content = e.target.value; updateCard(); };
+  $("e-retired").onchange = (e) => {
+    if (e.target.checked) { card.retired = true; } else { delete card.retired; }
+    updateCard();
+  };
+  if (selected >= loadedCount && selected === config.Cards.length - 1) {
+    const remove = document.createElement("button");
+    remove.textContent = "Remove this new card";
+    remove.title = "Only a card added since the last save can be removed; saved cards are retired instead";
+    remove.onclick = () => { config.Cards.pop(); selected = Math.max(0, selected - 1); changed(); renderAll(); };
+    $("e-actions").append(remove);
+  }
+  updateCard(true);
+}
+
+function updateCard(initial) {
+  const card = config.Cards[selected];
+  setCount("title-count", (card.title || "").length, limits.title);
+  setCount("content-count", (card.content || "").length, limits.content);
+  $("e-state").textContent = card.retired ? "retired" : (selected >= loadedCount ? "new" : "");
+  $("p-title").textContent = card.title || "";
+  $("p-content").textContent = card.content || "";
+  fit(document.querySelector(".p-title"), 34, 10);
+  fit(document.querySelector(".p-content"), 26, 9);
+  if (!initial) {
+    const row = $("list").querySelector(".row.selected");
+    if (row) {
+      row.querySelector(".t").textContent = card.title || "(no title)";
+      row.querySelector(".c").textContent = card.content || "(no text)";
+      row.classList.toggle("retired", !!card.retired);
+    }
+    changed();
+  }
+  renderCardIssues();
+}
+
+function setCount(id, length, max) {
+  const element = $(id);
+  element.textContent = length + " / " + max;
+  element.classList.toggle("over", length > max);
+}
+
+// Like Unity's Best Fit: the largest font size, down to a minimum, at which the text fits its box.
+function fit(box, max, min) {
+  const span = box.firstElementChild;
+  let low = min, high = max;
+  while (low < high) {
+    const size = Math.ceil((low + high) / 2);
+    span.style.fontSize = size + "px";
+    if (span.scrollHeight <= box.clientHeight && span.scrollWidth <= box.clientWidth) { low = size; } else { high = size - 1; }
+  }
+  span.style.fontSize = low + "px";
+}
+
+function issueElement(issue, clickable) {
+  const element = document.createElement("div");
+  element.className = "issue " + issue.severity + (clickable && issue.cardId !== null ? " clickable" : "");
+  const where = issue.cardId !== null ? "Card " + issue.cardId + ": " : (issue.location ? issue.location + ": " : "");
+  element.textContent = (clickable ? where : "") + issue.message;
+  if (clickable && issue.cardId !== null) { element.onclick = () => select(issue.cardId); }
+  return element;
+}
+
+function renderCardIssues() {
+  const box = $("card-issues");
+  if (!box) { return; }
+  box.replaceChildren(...cardIssues(selected).map((i) => issueElement(i, false)));
+}
+
+function renderIssues() {
+  const box = $("issues");
+  const order = { error: 0, warning: 1, info: 2 };
+  const sorted = [...issues].sort((a, b) => order[a.severity] - order[b.severity]);
+  if (sorted.length === 0) {
+    box.innerHTML = '<span class="empty">None. CI will accept this.</span>';
+    return;
+  }
+  box.replaceChildren(...sorted.map((i) => issueElement(i, true)));
+}
+
+function renderAll() {
+  renderList();
+  renderEditor();
+  renderIssues();
+}
+
+$("search").oninput = renderList;
+$("filter").onchange = renderList;
+$("save").onclick = save;
+$("reload").onclick = () => {
+  if (!dirty || confirm("Discard your unsaved changes and load the file from disk?")) { load(); }
+};
+$("add").onclick = () => {
+  config.Cards.push({ id: config.Cards.length, title: "", content: "" });
+  $("filter").value = "all";
+  $("search").value = "";
+  select(config.Cards.length - 1);
+  changed();
+  $("e-title").focus();
+};
+$("inspectors").oninput = (e) => {
+  config.InspectorUsernames = e.target.value.split("\n").filter((line) => line.length > 0);
+  changed();
+};
+document.addEventListener("keydown", (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key === "s") { e.preventDefault(); save(); }
+});
+window.addEventListener("beforeunload", (e) => { if (dirty) { e.preventDefault(); } });
+
+load();
+</script>
+</body>
+</html>
