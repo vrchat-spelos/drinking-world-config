@@ -52,10 +52,11 @@
   .issue { font-size: 13px; padding: 5px 8px; border-left: 3px solid; background: #1b1b21; border-radius: 0 4px 4px 0; }
   .issue.error { border-color: var(--error); } .issue.warning { border-color: var(--warning); } .issue.info { border-color: var(--info); }
   .issue.clickable { cursor: pointer; } .issue.clickable:hover { background: #24242c; }
+  .issue a { color: var(--info); cursor: pointer; }
   .preview-wrap { display: grid; gap: 6px; }
   .preview-wrap .note { color: var(--muted); font-size: 12px; }
   /* Roughly the in-world card: both texts use Best Fit, shrinking until they fit their box. */
-  .preview { width: 420px; height: 300px; background: #f4efe4; color: #1b1b1b; border-radius: 14px; padding: 18px 22px;
+  .preview { width: 420px; height: 300px; background: #26262e; color: #ece6d8; border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px;
              display: grid; grid-template-rows: 32% 1fr; gap: 8px; box-shadow: 0 6px 24px #0008; }
   .preview .fit { overflow: hidden; display: flex; justify-content: center; text-align: center; word-wrap: break-word; }
   .preview .p-title { align-items: center; font-weight: 700; }
@@ -96,6 +97,10 @@
     <div>
       <h3>Problems</h3>
       <div id="issues"></div>
+    </div>
+    <div>
+      <h3>Changes since last commit</h3>
+      <div id="changes"></div>
     </div>
     <div>
       <h3>Inspectors</h3>
@@ -323,9 +328,26 @@ function issueElement(issue, clickable) {
   const element = document.createElement("div");
   element.className = "issue " + issue.severity + (clickable && issue.cardId !== null ? " clickable" : "");
   const where = issue.cardId !== null ? "Card " + issue.cardId + ": " : (issue.location ? issue.location + ": " : "");
-  element.textContent = (clickable ? where : "") + issue.message;
+  element.append(clickable ? where : "", ...linkCards(issue.message));
   if (clickable && issue.cardId !== null) { element.onclick = () => select(issue.cardId); }
   return element;
+}
+
+// Turns each "card N" in a message into a link that opens card N.
+function linkCards(message) {
+  const parts = [];
+  let last = 0;
+  for (const match of message.matchAll(/\bcard (\d+)\b/gi)) {
+    const id = Number(match[1]);
+    if (!config || id >= config.Cards.length) { continue; }
+    const link = document.createElement("a");
+    link.textContent = match[0];
+    link.onclick = (event) => { event.stopPropagation(); select(id); };
+    parts.push(message.slice(last, match.index), link);
+    last = match.index + match[0].length;
+  }
+  parts.push(message.slice(last));
+  return parts;
 }
 
 function renderCardIssues() {
@@ -337,12 +359,20 @@ function renderCardIssues() {
 function renderIssues() {
   const box = $("issues");
   const order = { error: 0, warning: 1, info: 2 };
-  const sorted = [...issues].sort((a, b) => order[a.severity] - order[b.severity]);
-  if (sorted.length === 0) {
+  const problems = issues.filter((i) => i.severity !== "info").sort((a, b) => order[a.severity] - order[b.severity]);
+  if (problems.length === 0) {
     box.innerHTML = '<span class="empty">None. CI will accept this.</span>';
-    return;
+  } else {
+    box.replaceChildren(...problems.map((i) => issueElement(i, true)));
   }
-  box.replaceChildren(...sorted.map((i) => issueElement(i, true)));
+  // Notes compare with the last git commit, not the last save, so they stay until the change is committed.
+  const changes = issues.filter((i) => i.severity === "info");
+  const changeBox = $("changes");
+  if (changes.length === 0) {
+    changeBox.innerHTML = '<span class="empty">None.</span>';
+  } else {
+    changeBox.replaceChildren(...changes.map((i) => issueElement(i, true)));
+  }
 }
 
 function renderAll() {
