@@ -1,0 +1,3538 @@
+{
+  "$schema": "../schema/source.schema.json",
+  "InspectorUsernames": [
+    "Spelos"
+  ],
+  "Cards": [
+    {
+      "id": 0,
+      "title": "Jack who?",
+      "content": "Name 2 facts about Jack Daniel's or drink"
+    },
+    {
+      "id": 1,
+      "title": "Vegetarians",
+      "content": "Vegetarians drink"
+    },
+    {
+      "id": 2,
+      "title": "Longest hair",
+      "content": "The player with the longest hair must drink. Avatar or IRL, your choice"
+    },
+    {
+      "id": 3,
+      "title": "That's what I thought",
+      "content": "You must be nice for the next round"
+    },
+    {
+      "id": 4,
+      "title": "One of those people",
+      "content": "Non-VR players drink"
+    },
+    {
+      "id": 5,
+      "title": "Your Highness",
+      "content": "For the next round, before anyone drinks, they must respectfully ask for your permission. You may not say no, but you can take your time deciding"
+    },
+    {
+      "id": 6,
+      "title": "Mom? Dad?",
+      "content": "Pick two players you'd like to be your adoptive parents. They must drink if they wouldn't adopt you"
+    },
+    {
+      "id": 7,
+      "title": "Kiss as many players as you want",
+      "content": "Kiss as many players as you want, drink for the number of players you don't kiss"
+    },
+    {
+      "id": 8,
+      "title": "Player to your left",
+      "content": "The player left of you must drink"
+    },
+    {
+      "id": 9,
+      "title": "Next eye contact",
+      "content": "The next person to make eye contact with you must drink"
+    },
+    {
+      "id": 10,
+      "title": "AA meeting",
+      "content": "Go around saying 'Hello, my name is ___ and I'm an alcoholic' until it gets back to you"
+    },
+    {
+      "id": 11,
+      "title": "Charades",
+      "content": "Without talking, explain an animal. Others guess which animal it is. If you're on desktop, take a shot. Whoever guesses it doesn't drink, everyone else does"
+    },
+    {
+      "id": 12,
+      "title": "Can play an instrument",
+      "content": "Anyone who can play an instrument drinks"
+    },
+    {
+      "id": 13,
+      "title": "Yum",
+      "content": "Tell us what you think about 'Vore'. Then everyone stays quiet to think about what you said, after which everyone takes a shot"
+    },
+    {
+      "id": 14,
+      "title": "Word association",
+      "content": "Pick a word. The next person says a word related to it within 5 seconds. Go around until someone fails. They must drink"
+    },
+    {
+      "id": 15,
+      "title": "Pick a side: red or blue",
+      "content": "Everyone choose which side they prefer, Red or Blue, the smallest side must all drink"
+    },
+    {
+      "id": 16,
+      "title": "Been sick while drinking",
+      "content": "Anyone who has been sick while drinking must drink"
+    },
+    {
+      "id": 17,
+      "title": "300",
+      "content": "Everyone starts counting up from 0. See how far you can get with just one breath. The person who counted the lowest drinks"
+    },
+    {
+      "id": 18,
+      "title": "Fists of five",
+      "content": "On the count of three, all players must show a number on their hand from one to five. Any players with the same number must drink. Desktop users just drink"
+    },
+    {
+      "id": 19,
+      "title": "Biggest nose",
+      "content": "The player with the biggest nose must drink"
+    },
+    {
+      "id": 20,
+      "title": "DJ Annoyance",
+      "content": "Drink if you've ever used a soundboard in VRChat"
+    },
+    {
+      "id": 21,
+      "title": "Most kinky",
+      "content": "The kinkiest player must drink"
+    },
+    {
+      "id": 22,
+      "title": "Tom & Jerry",
+      "content": "If there are players named Tom and Jerry, everyone takes two shots"
+    },
+    {
+      "id": 23,
+      "title": "Chill",
+      "content": "Go drink a glass of water"
+    },
+    {
+      "id": 24,
+      "title": "Tea Time",
+      "content": "Go make yourself a cup of tea"
+    },
+    {
+      "id": 25,
+      "title": "Show us",
+      "content": "Show everyone your lewdest avatar"
+    },
+    {
+      "id": 26,
+      "title": "Double-edged Art",
+      "content": "Pick someone to take a shot for every famous painter you can name. You must state their full name and if you get it wrong, you must take three shots"
+    },
+    {
+      "id": 27,
+      "title": "<o> <x>",
+      "content": "Players whose avatar's eyes are different colors drink"
+    },
+    {
+      "id": 28,
+      "title": "Flirty",
+      "content": "Flirt with another player for the next round"
+    },
+    {
+      "id": 29,
+      "title": "Crypto",
+      "content": "Drink if you own cryptocurrency"
+    },
+    {
+      "id": 30,
+      "title": "Shoulder massage",
+      "content": "Give the player on your right a shoulder massage or drink"
+    },
+    {
+      "id": 31,
+      "title": "Um... H-Hi",
+      "content": "Take a shot if you're shy"
+    },
+    {
+      "id": 32,
+      "title": "So kissable",
+      "content": "Put on lipstick or take three sips"
+    },
+    {
+      "id": 33,
+      "title": "Quickly!",
+      "content": "Everyone must Respawn, the last person to do so must drink"
+    },
+    {
+      "id": 34,
+      "title": "Sad Happy",
+      "content": "Drink if you lowkey like being sad"
+    },
+    {
+      "id": 35,
+      "title": "If you can",
+      "content": "Drink if you can read this"
+    },
+    {
+      "id": 36,
+      "title": "Bro u copying me?",
+      "content": "Whatever the player to your right does, you have to copy. Drink if you forget. If your hardware differs just take a shot"
+    },
+    {
+      "id": 37,
+      "title": ">:(",
+      "content": "Take a shot for every mute player"
+    },
+    {
+      "id": 38,
+      "title": "How many countries",
+      "content": "Drink for how many countries you've been to"
+    },
+    {
+      "id": 39,
+      "title": "Pay respect",
+      "content": "You must hold down the 'F' key on your keyboard for the next round"
+    },
+    {
+      "id": 40,
+      "title": "Choose someone to down",
+      "content": "Choose someone to down their drink"
+    },
+    {
+      "id": 41,
+      "title": "Never have I ever",
+      "content": "Play one round of never have I ever"
+    },
+    {
+      "id": 42,
+      "title": "Is that your fan?",
+      "content": "Blow into your microphone every time someone drinks for the next round. Take a shot if you forget"
+    },
+    {
+      "id": 43,
+      "title": "Floaties",
+      "content": "Every full body user floating in the air takes a shot"
+    },
+    {
+      "id": 44,
+      "title": "Weakling",
+      "content": "What is the weakest animal that would still defeat you. Make that animal's noise and then drink"
+    },
+    {
+      "id": 45,
+      "title": "Beg",
+      "content": "Beg the player on your left not to make you drink. They can then decide if you should drink or not"
+    },
+    {
+      "id": 46,
+      "title": "Look-alike",
+      "content": "Choose which two players look the most alike, they must both drink"
+    },
+    {
+      "id": 47,
+      "title": "Lipstick kiss",
+      "content": "Anyone wearing lipstick must drink, and kiss someone on the cheek"
+    },
+    {
+      "id": 48,
+      "title": "Homeboy",
+      "content": "Drink if you've never left your country"
+    },
+    {
+      "id": 49,
+      "title": "Weird in public",
+      "content": "Everyone who has ever streamed VRChat takes a shot"
+    },
+    {
+      "id": 50,
+      "title": "Pick 3",
+      "content": "Pick three players to drink"
+    },
+    {
+      "id": 51,
+      "title": "Dance Dance Dance",
+      "content": "Dance until your next round or down your drink"
+    },
+    {
+      "id": 52,
+      "title": "Google shills",
+      "content": "Everyone using Google Chrome drinks"
+    },
+    {
+      "id": 53,
+      "title": "Nom Nom Nom",
+      "content": "For the next 2 rounds, eat something instead of drinking"
+    },
+    {
+      "id": 54,
+      "title": "Worth it",
+      "content": "Drink if you haven't played any other VR game in the last week"
+    },
+    {
+      "id": 55,
+      "title": "Homework",
+      "content": "The person to your left picks a topic. You have one round to do some research on the topic. When it's your turn again, you must present your findings to everyone. If they don't like it, take two shots"
+    },
+    {
+      "id": 56,
+      "title": "Whose kink is this?",
+      "content": "Everyone into giantess takes a shot. If you have no idea, don't look it up"
+    },
+    {
+      "id": 57,
+      "title": "Banned Words",
+      "content": "You can pick two words that are banned for two rounds, if anyone says one of these words they must drink"
+    },
+    {
+      "id": 58,
+      "title": "Blue-eyed players",
+      "content": "Blue-eyed players drink"
+    },
+    {
+      "id": 59,
+      "title": "Joke",
+      "content": "Tell a joke, if no one laughs then you must drink"
+    },
+    {
+      "id": 60,
+      "title": "Spooky",
+      "content": "If this was a horror movie, who would die first and last? Both of them drink"
+    },
+    {
+      "id": 61,
+      "title": "Gimmick",
+      "content": "The next round you may only speak with your hands up. Drink every time you forget"
+    },
+    {
+      "id": 62,
+      "title": "Favorite book",
+      "content": "Tell everyone your favorite book and then drink"
+    },
+    {
+      "id": 63,
+      "title": "You got a license for that?",
+      "content": "Everyone whose avatar has a gun takes a shot"
+    },
+    {
+      "id": 64,
+      "title": "You and Me",
+      "content": "Pick someone, they have to drink whenever you drink for the next 2 rounds"
+    },
+    {
+      "id": 65,
+      "title": "Supplies",
+      "content": "Everyone should go grab some supplies. Drinks, snacks, pillows, go get 'em"
+    },
+    {
+      "id": 66,
+      "title": "Love you!",
+      "content": "Everyone except for amazing people who submitted their feedback to this map takes a shot"
+    },
+    {
+      "id": 67,
+      "title": "Girl shortest hair",
+      "content": "The girl with the shortest hair must drink"
+    },
+    {
+      "id": 68,
+      "title": "goo goo ga ga",
+      "content": "Talk like a child for the next round"
+    },
+    {
+      "id": 69,
+      "title": "Inconsiderate",
+      "content": "Players with PC only avatars drink"
+    },
+    {
+      "id": 70,
+      "title": "Simpage",
+      "content": "Everyone who has ever simped takes a shot"
+    },
+    {
+      "id": 71,
+      "title": "Just like dad",
+      "content": "The player to your left drinks and then spanks you"
+    },
+    {
+      "id": 72,
+      "title": "Revenge",
+      "content": "Pick someone to drink. They then pick someone, too"
+    },
+    {
+      "id": 73,
+      "title": "Woof",
+      "content": "Furries take two shots"
+    },
+    {
+      "id": 74,
+      "title": "I love you, passionately",
+      "content": "Tell the player on your left that you love them, passionately"
+    },
+    {
+      "id": 75,
+      "title": "Sex with more than 10 people",
+      "content": "Anyone who has had sex with more than 10 people must drink"
+    },
+    {
+      "id": 76,
+      "title": "-> <-",
+      "content": "Switch seats with the player to your right"
+    },
+    {
+      "id": 77,
+      "title": "Not drunk",
+      "content": "Anyone who claims they are not drunk must drink"
+    },
+    {
+      "id": 78,
+      "title": "Spelling bee",
+      "content": "Pick a player and an English word. If the player cannot spell it, they must drink"
+    },
+    {
+      "id": 79,
+      "title": "Trusted yet?",
+      "content": "Drink if you've done ERP"
+    },
+    {
+      "id": 80,
+      "title": "Rough times",
+      "content": "Drink if you or someone you know survived COVID-19"
+    },
+    {
+      "id": 81,
+      "title": "Nice",
+      "content": "The person with the best microphone quality drinks"
+    },
+    {
+      "id": 82,
+      "title": "Lucky you",
+      "content": "Draw a card again, if you don't like it, you can draw one more"
+    },
+    {
+      "id": 83,
+      "title": "Unemployed",
+      "content": "Unemployed Drink"
+    },
+    {
+      "id": 84,
+      "title": "Back to you...",
+      "content": "For the next round, every time you speak, do your best TV reporter impression. Take a shot if you stutter"
+    },
+    {
+      "id": 85,
+      "title": "On their phone",
+      "content": "Anyone on their phone right now must drink"
+    },
+    {
+      "id": 86,
+      "title": "12345678910",
+      "content": "Think of a number from 1-10, the other players must go clockwise guessing the number, whoever gets it correct can choose someone to drink"
+    },
+    {
+      "id": 87,
+      "title": "Isn't straight",
+      "content": "Anyone who isn't straight must drink"
+    },
+    {
+      "id": 88,
+      "title": "Rule 3",
+      "content": "You can create a rule that players must follow or drink, for example: \"always be holding your drink\" or \"don't look at your phone\""
+    },
+    {
+      "id": 89,
+      "title": "Flex thy wealth",
+      "content": "Full body users drink"
+    },
+    {
+      "id": 90,
+      "title": "EUROPA",
+      "content": "Europeans drink!"
+    },
+    {
+      "id": 91,
+      "title": "Round of applause",
+      "content": "Applaud every time someone has to drink until your next turn! Forget to applaud and take one shot"
+    },
+    {
+      "id": 92,
+      "title": "Spicy",
+      "content": "Tell everyone what your kink is"
+    },
+    {
+      "id": 93,
+      "title": "Take a drink",
+      "content": "Take a drink"
+    },
+    {
+      "id": 94,
+      "title": "6 months single",
+      "content": "Drink if you have been single for 6 months or more"
+    },
+    {
+      "id": 95,
+      "title": "Fingers pointing",
+      "content": "Everyone point at a player, the player with the most fingers pointed at them must drink. Desktop users hang their heads in shame"
+    },
+    {
+      "id": 96,
+      "title": "Comfort",
+      "content": "Play with your feet on the table for the next round"
+    },
+    {
+      "id": 97,
+      "title": "Coooool",
+      "content": "Put two ice cubes in your mouth"
+    },
+    {
+      "id": 98,
+      "title": "3rd",
+      "content": "Talk about yourself in 3rd person for the next round"
+    },
+    {
+      "id": 99,
+      "title": "Ouch",
+      "content": "Slap yourself or take two shots"
+    },
+    {
+      "id": 100,
+      "title": "Choose a Theme",
+      "content": "Choose a theme. Everyone must go round and name something from that theme until someone can't, the loser must drink. For example: You choose colors and the group must go round naming colors"
+    },
+    {
+      "id": 101,
+      "title": "Upload!",
+      "content": "Stand in the campfire and select Camera > VRCive Panorama. If you're on Quest or Desktop then drink"
+    },
+    {
+      "id": 102,
+      "title": "Default",
+      "content": "For the next round, you must talk in your native language. And you may not stay quiet for longer than 5 minutes"
+    },
+    {
+      "id": 103,
+      "title": "Every sibling",
+      "content": "Drink for every sibling you have"
+    },
+    {
+      "id": 104,
+      "title": "Stop",
+      "content": "Everyone must stay completely still until one person moves. Whoever moves must drink"
+    },
+    {
+      "id": 105,
+      "title": "Hush Kid",
+      "content": "Everyone must mute all players that are not drinking alcohol for the next round"
+    },
+    {
+      "id": 106,
+      "title": "Inspired",
+      "content": "Do a motivational speech after which everyone drinks"
+    },
+    {
+      "id": 107,
+      "title": "Swap Avatars",
+      "content": "Swap avatars with the player in front of you. If the avatar is private, you both drink and must wear the Toothbrush avatar"
+    },
+    {
+      "id": 108,
+      "title": "Drink",
+      "content": "Drink"
+    },
+    {
+      "id": 109,
+      "title": "OwO",
+      "content": "Lick the person to your left's face"
+    },
+    {
+      "id": 110,
+      "title": "Please, take a seat",
+      "content": "Last person to sit down (avatar animation or full body) takes a shot while everyone else chants 'TAKE A SEAT! TAKE A SEAT!'"
+    },
+    {
+      "id": 111,
+      "title": "You're late",
+      "content": "That last player who joined must drink"
+    },
+    {
+      "id": 112,
+      "title": "Creepy",
+      "content": "You have to look at one player for the next round"
+    },
+    {
+      "id": 113,
+      "title": "Silent",
+      "content": "Stay silent for one round or drink"
+    },
+    {
+      "id": 114,
+      "title": "left or right",
+      "content": "Kiss either the player on your left or right, you choose..."
+    },
+    {
+      "id": 115,
+      "title": "Crash",
+      "content": "The last person who crashed drinks"
+    },
+    {
+      "id": 116,
+      "title": ":::",
+      "content": "Players with freckles drink"
+    },
+    {
+      "id": 117,
+      "title": "Tell them",
+      "content": "Call someone and tell them you love them"
+    },
+    {
+      "id": 118,
+      "title": "Would you?",
+      "content": "Take a shot if you would like to be born as the opposite sex"
+    },
+    {
+      "id": 119,
+      "title": "Cats or Dogs",
+      "content": "Everyone vote if they prefer dogs or cats, the side with the least votes must drink"
+    },
+    {
+      "id": 120,
+      "title": "10 seconds",
+      "content": "Finish your drink in under 10 seconds, if you fail then finish that drink and one more"
+    },
+    {
+      "id": 121,
+      "title": "Eaten during this game",
+      "content": "Anyone who has eaten during this game must drink"
+    },
+    {
+      "id": 122,
+      "title": "FBI open up",
+      "content": "Read out your browser history out loud. Take two shots if you're unwilling, or unable to do so"
+    },
+    {
+      "id": 123,
+      "title": "Quickly",
+      "content": "Last person to say UwU drinks"
+    },
+    {
+      "id": 124,
+      "title": "Me no English",
+      "content": "You must not speak English for one round"
+    },
+    {
+      "id": 125,
+      "title": "Shame on you",
+      "content": "Drink if you've ever been a Ugandan Knuckles"
+    },
+    {
+      "id": 126,
+      "title": "Drunkest player",
+      "content": "The drunkest player must take another drink"
+    },
+    {
+      "id": 127,
+      "title": "smh",
+      "content": "The player with the longest playtime in VRChat drinks"
+    },
+    {
+      "id": 128,
+      "title": "About time",
+      "content": "Go change your shirt then drink"
+    },
+    {
+      "id": 129,
+      "title": "Cat lovers",
+      "content": "Everyone with The Black Cat in the first five maps in your Recently visited worlds section drinks"
+    },
+    {
+      "id": 130,
+      "title": "Oh no",
+      "content": "Last person to turn into the green toothbrush drinks"
+    },
+    {
+      "id": 131,
+      "title": "onii-chan",
+      "content": "Everyone who watched hentai this week must drink"
+    },
+    {
+      "id": 132,
+      "title": "Are ya drinkin' son?",
+      "content": "Drink if you've gotten drunk with your father"
+    },
+    {
+      "id": 133,
+      "title": "Hairiest",
+      "content": "The hairiest player drinks. You pick if Avatar or IRL"
+    },
+    {
+      "id": 134,
+      "title": "Green-eyed players",
+      "content": "Green-eyed players drink"
+    },
+    {
+      "id": 135,
+      "title": "A thousand bucks",
+      "content": "Valve Index players drink"
+    },
+    {
+      "id": 136,
+      "title": "Rule 1",
+      "content": "You can create a rule that players must follow or drink, for example: \"no one can say any name\" or \"players must only use their left hand\""
+    },
+    {
+      "id": 137,
+      "title": "Psycho",
+      "content": "Pick a player that needs therapy. Both of you drink"
+    },
+    {
+      "id": 138,
+      "title": "Mutes",
+      "content": "Everyone who doesn't talk drinks"
+    },
+    {
+      "id": 139,
+      "title": "Still as a statue",
+      "content": "Stay completely still like a statue for one round"
+    },
+    {
+      "id": 140,
+      "title": "Cough Cough",
+      "content": "Last person to cough drinks"
+    },
+    {
+      "id": 141,
+      "title": "Haxxored",
+      "content": "Share your contacts, the group picks one person from your contacts and drafts a message. You either take two shots or send the message to that contact"
+    },
+    {
+      "id": 142,
+      "title": "Shortcut",
+      "content": "Pick someone else, it's their turn now"
+    },
+    {
+      "id": 143,
+      "title": "Truly Evil",
+      "content": "For the next round, everyone must perform an evil laugh before each drink"
+    },
+    {
+      "id": 144,
+      "title": "Snacks!",
+      "content": "Take a shot if you have snacks"
+    },
+    {
+      "id": 145,
+      "title": "Favorite movies",
+      "content": "You and the player on your right say your favorite movies, the rest of the players vote which movie is worse, the player with the most votes must drink"
+    },
+    {
+      "id": 146,
+      "title": "Oof",
+      "content": "Drink if you ever sent someone a sexy selfie"
+    },
+    {
+      "id": 147,
+      "title": "Shake hands",
+      "content": "Shake hands with every player. Drink if you're on desktop"
+    },
+    {
+      "id": 148,
+      "title": "Chug Card",
+      "content": "You may shout \"chug\" at any point and everyone has to finish their drinks. can only be used once"
+    },
+    {
+      "id": 149,
+      "title": "Tough one",
+      "content": "Change your username or take two shots"
+    },
+    {
+      "id": 150,
+      "title": "Staring competition",
+      "content": "Have a staring competition with the person in front of you, the loser must drink"
+    },
+    {
+      "id": 151,
+      "title": "Basement dwellers",
+      "content": "Everyone living with their parents drinks"
+    },
+    {
+      "id": 152,
+      "title": "You're not special",
+      "content": "Everyone with special characters in their username takes a shot"
+    },
+    {
+      "id": 153,
+      "title": "Favorite color match",
+      "content": "Everyone says their favorite color, players who say the same color must drink"
+    },
+    {
+      "id": 154,
+      "title": "Going to the bar",
+      "content": "Starting with you, go round in a circle saying \"im going to the bar and im going to buy...\" and add an alcoholic beverage. the next person must name every beverage that has been said so far and add a new one. the first to forget one or repeat one "
+    },
+    {
+      "id": 155,
+      "title": "Cheers!",
+      "content": "Insult someone and then drink"
+    },
+    {
+      "id": 156,
+      "title": "Music to my ears",
+      "content": "Everyone who has heard another player throw up this game takes a shot"
+    },
+    {
+      "id": 157,
+      "title": "Lie and drink",
+      "content": "Lie on your back and drink"
+    },
+    {
+      "id": 158,
+      "title": "Mouthfull",
+      "content": "Put something in your mouth for the next round"
+    },
+    {
+      "id": 159,
+      "title": "Bottoms up old man",
+      "content": "Oldest player drinks"
+    },
+    {
+      "id": 160,
+      "title": "Refreshing",
+      "content": "Drink a glass of water. Everyone else takes a shot"
+    },
+    {
+      "id": 161,
+      "title": "Besties",
+      "content": "Players drinking the same thing take a shot"
+    },
+    {
+      "id": 162,
+      "title": "Eyes closed",
+      "content": "Play this round with your eyes closed"
+    },
+    {
+      "id": 163,
+      "title": "Meditation",
+      "content": "Guide others through a short meditation. Then everyone takes a shot"
+    },
+    {
+      "id": 164,
+      "title": "Alcoholism",
+      "content": "Take a shot if it's Monday"
+    },
+    {
+      "id": 165,
+      "title": "Officer?",
+      "content": "Drink if you've been part of LPD (Loli Police)"
+    },
+    {
+      "id": 166,
+      "title": "You drink double",
+      "content": "You have to drink double for one round"
+    },
+    {
+      "id": 167,
+      "title": "Gestures",
+      "content": "Everyone pick the same avatar. Make a gesture, the player to the left of you must make that gesture and make another one, keep going round clockwise adding gestures until someone forgets one, the player who forgets one must drink"
+    },
+    {
+      "id": 168,
+      "title": "Ooga Booga",
+      "content": "You can only speak in three-word sentences until your next turn. Drink every time you forget"
+    },
+    {
+      "id": 169,
+      "title": "Cringe",
+      "content": "Pick the cringiest player, the must drink"
+    },
+    {
+      "id": 170,
+      "title": "The real party",
+      "content": "Cry a little and then drink"
+    },
+    {
+      "id": 171,
+      "title": "Wine drinkers drink",
+      "content": "Wine drinkers drink"
+    },
+    {
+      "id": 172,
+      "title": "Everyone drink",
+      "content": "Everyone drink"
+    },
+    {
+      "id": 173,
+      "title": "There you go",
+      "content": "Veteran and Legendary players take three shots"
+    },
+    {
+      "id": 174,
+      "title": "Clothes off drink",
+      "content": "Take off a piece of clothing and drink"
+    },
+    {
+      "id": 175,
+      "title": "Camera",
+      "content": "Everyone with their VRChat camera out drinks"
+    },
+    {
+      "id": 176,
+      "title": "Smokers drink",
+      "content": "Smokers drink"
+    },
+    {
+      "id": 177,
+      "title": "Hard Cash",
+      "content": "The last player to use the Money emoji drinks"
+    },
+    {
+      "id": 178,
+      "title": "Kermit",
+      "content": "Drink for every Kermit the frog avatar in the room"
+    },
+    {
+      "id": 179,
+      "title": "Not a problem",
+      "content": "Everyone who never drank during daytime takes a shot"
+    },
+    {
+      "id": 180,
+      "title": "Tunes",
+      "content": "Everyone with Spotify Premium takes a shot"
+    },
+    {
+      "id": 181,
+      "title": "Knock knock",
+      "content": "Knock on wood then drink"
+    },
+    {
+      "id": 182,
+      "title": "General knowledge question",
+      "content": "Ask the player on your right a general knowledge question, if they are correct then you drink, but if they are wrong they must drink"
+    },
+    {
+      "id": 183,
+      "title": "10",
+      "content": "Do 10 squats, if you cannot, drink"
+    },
+    {
+      "id": 184,
+      "title": "2 truths 1 lie",
+      "content": "Tell everyone two truths and one lie Every player must guess which one is a lie Every player that gets it wrong must drink"
+    },
+    {
+      "id": 185,
+      "title": "Beat",
+      "content": "Drum a beat on the table, if the player on your right cannot repeat it they must drink"
+    },
+    {
+      "id": 186,
+      "title": "Community supporter",
+      "content": "You must post a guide on Steam's community page for VRChat"
+    },
+    {
+      "id": 187,
+      "title": "Tallest player",
+      "content": "The tallest player must stand up for one round"
+    },
+    {
+      "id": 188,
+      "title": "Science Question",
+      "content": "Ask the player to the left of you a science question, if they are correct you drink, if not they drink"
+    },
+    {
+      "id": 189,
+      "title": "Looking at this card",
+      "content": "Everyone looking at this card must drink"
+    },
+    {
+      "id": 190,
+      "title": "3 adjectives",
+      "content": "Pick 3 adjectives to describe the person on your left and then both drink"
+    },
+    {
+      "id": 191,
+      "title": "Females drink",
+      "content": "Females drink"
+    },
+    {
+      "id": 192,
+      "title": "Damn bro",
+      "content": "Say something depressing and then drink"
+    },
+    {
+      "id": 193,
+      "title": "Up to you",
+      "content": "Either friend everyone in the room, or drink for every player that is not your friend"
+    },
+    {
+      "id": 194,
+      "title": "Discord goes brrr...",
+      "content": "Discord Nitro users drink"
+    },
+    {
+      "id": 195,
+      "title": "Drink Twice",
+      "content": "Drink twice"
+    },
+    {
+      "id": 196,
+      "title": "Only Whisper",
+      "content": "You must only whisper until your next turn"
+    },
+    {
+      "id": 197,
+      "title": "Russia",
+      "content": "Speak with a Russian accent for one round, my friend. If you also drink Vodka, take two shots"
+    },
+    {
+      "id": 198,
+      "title": "Back in my day...",
+      "content": "Drink if you remember the days without the trust system"
+    },
+    {
+      "id": 199,
+      "title": "Ignore me",
+      "content": "Everyone ignores this player for one round"
+    },
+    {
+      "id": 200,
+      "title": "Weird",
+      "content": "All players with shoes on must drink"
+    },
+    {
+      "id": 201,
+      "title": "Vegans drink",
+      "content": "Vegans drink"
+    },
+    {
+      "id": 202,
+      "title": "Roast Session",
+      "content": "The group will take turns roasting you. This card won't force you, but feel free to take a shot afterward"
+    },
+    {
+      "id": 203,
+      "title": "Not in this game",
+      "content": "Everyone who wears an avatar of their sex drinks"
+    },
+    {
+      "id": 204,
+      "title": "Biggest fear",
+      "content": "Tell everyone your biggest fear and then drink"
+    },
+    {
+      "id": 205,
+      "title": "Pug lovers",
+      "content": "Everyone with The Great Pug in the first five maps in your Recently visited worlds section drinks"
+    },
+    {
+      "id": 206,
+      "title": "Group Picture",
+      "content": "Take a group picture in which everyone takes a shot"
+    },
+    {
+      "id": 207,
+      "title": "Judge",
+      "content": "Everyone must dance for you, you can choose who does the worst dance and they must drink"
+    },
+    {
+      "id": 208,
+      "title": "Seriously",
+      "content": "Tell us what's wrong with you? Take a shot."
+    },
+    {
+      "id": 209,
+      "title": "Brown-eyed players",
+      "content": "Brown-eyed players drink"
+    },
+    {
+      "id": 210,
+      "title": "Ehm... Please?",
+      "content": "Favorite this world or take 4 shots"
+    },
+    {
+      "id": 211,
+      "title": "Left only",
+      "content": "Use only your left hand for one round"
+    },
+    {
+      "id": 212,
+      "title": "Immunity",
+      "content": "Don't drink for the next 3 rounds"
+    },
+    {
+      "id": 213,
+      "title": "Zucc",
+      "content": "You have to speak without emotions for the next round. Drink every time you fail"
+    },
+    {
+      "id": 214,
+      "title": "Lovebirds",
+      "content": "You and the player five spaces to your left must kiss passionately. If that player is you, take two shots"
+    },
+    {
+      "id": 215,
+      "title": "How old are you?",
+      "content": "Guess the age of each player. Drink for each one you get wrong (you get a leeway of 2 years)"
+    },
+    {
+      "id": 216,
+      "title": "Visitor Ammo",
+      "content": "Go to a different world and bring some Visitor users. For each visitor you bring, you can pick someone to take a shot"
+    },
+    {
+      "id": 217,
+      "title": "Hide your shame",
+      "content": "Trusted and Known Users must hide their rank for the next 2 rounds (you still count as Trusted or Known)"
+    },
+    {
+      "id": 218,
+      "title": "Twins",
+      "content": "For two rounds you have to drink every time the player to your left has to and vice versa"
+    },
+    {
+      "id": 219,
+      "title": "Didn't go too well",
+      "content": "Drink if you've tried to stop playing VRChat"
+    },
+    {
+      "id": 220,
+      "title": "Feel the pain",
+      "content": "Everyone without a VR headset takes a shot"
+    },
+    {
+      "id": 221,
+      "title": "10 Push-ups",
+      "content": "Do 10 push-ups, drink if you cannot"
+    },
+    {
+      "id": 222,
+      "title": "You choose - nicest smile",
+      "content": "You choose which player has the nicest smile, they must drink"
+    },
+    {
+      "id": 223,
+      "title": "Blondes Drink",
+      "content": "Blondes drink"
+    },
+    {
+      "id": 224,
+      "title": "Best haircut",
+      "content": "Everyone votes who has the best haircut, the player with the most votes must take a drink"
+    },
+    {
+      "id": 225,
+      "title": "Look mum no hands!",
+      "content": "Take a drink without using your hands"
+    },
+    {
+      "id": 226,
+      "title": "Dance monkey!",
+      "content": "Change into the green Toothbrush avatar and sing No no, don't touch me there..."
+    },
+    {
+      "id": 227,
+      "title": "Name the Song",
+      "content": "If you can name the song playing right now choose someone to drink, if there is no music then you must drink"
+    },
+    {
+      "id": 228,
+      "title": "You owe me",
+      "content": "Someone else can take this shot for you, but you'll owe them"
+    },
+    {
+      "id": 229,
+      "title": "Drink with me",
+      "content": "Pick a player to drink with you"
+    },
+    {
+      "id": 230,
+      "title": "Just drink",
+      "content": "just drink"
+    },
+    {
+      "id": 231,
+      "title": "THANK GOD",
+      "content": "The drunkest player does not drink for the next 4 rounds"
+    },
+    {
+      "id": 232,
+      "title": "Fill it up",
+      "content": "Fill your drink up"
+    },
+    {
+      "id": 233,
+      "title": "Enjoy the taste",
+      "content": "If you enjoy the taste of your drink, then take a drink"
+    },
+    {
+      "id": 234,
+      "title": "Met Today",
+      "content": "Any players that met today must drink"
+    },
+    {
+      "id": 235,
+      "title": "Pay attention",
+      "content": "For one round, whoever pulls the card must yell 'DRINK' if their card contains the letter 'x'. Whoever forgets, drinks"
+    },
+    {
+      "id": 236,
+      "title": "Let's be honest",
+      "content": "We're all cringe... We all take a shot..."
+    },
+    {
+      "id": 237,
+      "title": "Most skin",
+      "content": "The Player whose avatar is showing the most skin must drink"
+    },
+    {
+      "id": 238,
+      "title": "Adventure Time!",
+      "content": "Go to a different world and bring someone here"
+    },
+    {
+      "id": 239,
+      "title": "Bless you",
+      "content": "If anyone sneezes this game, they must take a shot. If anyone says 'Bless you', they take a shot"
+    },
+    {
+      "id": 240,
+      "title": "Bearded",
+      "content": "Bearded players drink"
+    },
+    {
+      "id": 241,
+      "title": "Makeup",
+      "content": "Any players wearing makeup must drink"
+    },
+    {
+      "id": 242,
+      "title": "Drink up, kiddo",
+      "content": "Take a shot"
+    },
+    {
+      "id": 243,
+      "title": "Old-timers",
+      "content": "Known and Trusted users drink"
+    },
+    {
+      "id": 244,
+      "title": "Heads or Tails",
+      "content": "Choose heads or tails and then flip a coin, if correct then everyone except you drinks, if incorrect then you drink"
+    },
+    {
+      "id": 245,
+      "title": "Can't stop until you stop",
+      "content": "All players start drinking and can't stop until you stop"
+    },
+    {
+      "id": 246,
+      "title": "Hug",
+      "content": "Hug any player"
+    },
+    {
+      "id": 247,
+      "title": "Strange face",
+      "content": "Everyone make a strange expression and then drink"
+    },
+    {
+      "id": 248,
+      "title": "Jack Daniel's",
+      "content": "Everyone who hasn't tried Jack Daniel's drinks"
+    },
+    {
+      "id": 249,
+      "title": "Most sober vote",
+      "content": "Everyone vote who the most sober player is, they must down their drink"
+    },
+    {
+      "id": 250,
+      "title": "UwU",
+      "content": "Yell out a nice and cute UwU or OwO then drink out of shame"
+    },
+    {
+      "id": 251,
+      "title": "Spilt Drinks",
+      "content": "Any player who has spilled a drink tonight must drink"
+    },
+    {
+      "id": 252,
+      "title": "Don't shoot",
+      "content": "Put your hands up for the next round"
+    },
+    {
+      "id": 253,
+      "title": "David and Goliath",
+      "content": "Player with the shortest username and player with the longest username both take a shot"
+    },
+    {
+      "id": 254,
+      "title": "NOT",
+      "content": "All players must end every sentence with \"not\" for one round. everytime someone forgets they must drink"
+    },
+    {
+      "id": 255,
+      "title": "Touch the ceiling",
+      "content": "Try touching the ceiling IRL without jumping, if you can't then you must drink"
+    },
+    {
+      "id": 256,
+      "title": "ergonomics",
+      "content": "Move your chair out of the way, you cannot use it until another player allows you to. During this time, you have drinking immunity"
+    },
+    {
+      "id": 257,
+      "title": "Mexican Wave",
+      "content": "Take a drink, then the player to your left drinks. Repeat until it gets back to you"
+    },
+    {
+      "id": 258,
+      "title": "T-minus 5",
+      "content": "Say five words starting with \"T\" in five seconds or drink"
+    },
+    {
+      "id": 259,
+      "title": "Single people",
+      "content": "All single people must drink"
+    },
+    {
+      "id": 260,
+      "title": "Shopping",
+      "content": "Pick another player, both of you go to an avatar world and pick a new avatar each, then come back to show the rest of the group, if the group doesn't like your new avatars, both of you drink"
+    },
+    {
+      "id": 261,
+      "title": "That's cringe",
+      "content": "Dab! If you're on desktop, go stand in a corner for one round"
+    },
+    {
+      "id": 262,
+      "title": "Hold hands with your left",
+      "content": "You must hold hands with the player on your left for one round. Awww"
+    },
+    {
+      "id": 263,
+      "title": "Anyone with a job",
+      "content": "Anyone with a job must drink"
+    },
+    {
+      "id": 264,
+      "title": "Dress up",
+      "content": "Pick a player, you decide which avatar they must wear"
+    },
+    {
+      "id": 265,
+      "title": "YouTubers",
+      "content": "Everyone with a YouTube channel drinks"
+    },
+    {
+      "id": 266,
+      "title": "English, innit?",
+      "content": "Speak with a British accent until your next turn. Take a shot each time you forget"
+    },
+    {
+      "id": 267,
+      "title": "Honest",
+      "content": "Every player can ask you one question, you must tell the truth or drink"
+    },
+    {
+      "id": 268,
+      "title": "Bad touchy",
+      "content": "For the next round, you must be touching someone at all times. If you're not touching anyone for more than 30 seconds, take a shot. If the person you're touching drinks, you drink with them"
+    },
+    {
+      "id": 269,
+      "title": "Cried this month",
+      "content": "Anyone who has cried in the last month must drink in sorrow"
+    },
+    {
+      "id": 270,
+      "title": "Forehead kiss",
+      "content": "Kiss the closest player to you on the forehead"
+    },
+    {
+      "id": 271,
+      "title": "Down your drink",
+      "content": "Down your drink (or take two shots)"
+    },
+    {
+      "id": 272,
+      "title": "Opposite Player",
+      "content": "The player opposite you must drink"
+    },
+    {
+      "id": 273,
+      "title": "Amen",
+      "content": "Drink if you think you'll die alone"
+    },
+    {
+      "id": 274,
+      "title": "Oldest player drinks",
+      "content": "Oldest player drinks"
+    },
+    {
+      "id": 275,
+      "title": "Slow drinking in the night",
+      "content": "Joji fans drink"
+    },
+    {
+      "id": 276,
+      "title": "Question Master",
+      "content": "For one round if anyone answers a question asked by you they must drink"
+    },
+    {
+      "id": 277,
+      "title": "DOB",
+      "content": "You must say the date of birth of the player ahead of you, if correct they drink, if incorrect you drink"
+    },
+    {
+      "id": 278,
+      "title": "Stoners drink",
+      "content": "Stoners drink"
+    },
+    {
+      "id": 279,
+      "title": "No U",
+      "content": "You can make someone else take your shot once in the next two rounds"
+    },
+    {
+      "id": 280,
+      "title": "Gecko?",
+      "content": "Player with the smallest avatar drinks"
+    },
+    {
+      "id": 281,
+      "title": "WEEKEND!",
+      "content": "If it's FRIDAY, everyone drinks"
+    },
+    {
+      "id": 282,
+      "title": "Nyah",
+      "content": "Everyone do a 'NYAH!' or take a shot"
+    },
+    {
+      "id": 283,
+      "title": "Zzz",
+      "content": "Drink if you've slept in VRChat"
+    },
+    {
+      "id": 284,
+      "title": "Adventure Time",
+      "content": " Go to a public FurHub instance, you must talk to people for 5 minutes. Then come back and tell the group about your experience. Everyone will most likely drink anyway"
+    },
+    {
+      "id": 285,
+      "title": "Drink check",
+      "content": "Name what each person is drinking. If you fail, take a shot"
+    },
+    {
+      "id": 286,
+      "title": "Truth or lie",
+      "content": "Say a statement about yourself, it can be a truth or lie, the other players must collectively decide if it's a truth or a lie. If they are incorrect they must drink, but if they are correct you must drink"
+    },
+    {
+      "id": 287,
+      "title": "Everyone but you and me",
+      "content": "Choose a player, everyone but you and that player must drink"
+    },
+    {
+      "id": 288,
+      "title": "Clockwise names",
+      "content": "Go round clockwise pointing at every player and saying their full names, if you can't do it then you must drink"
+    },
+    {
+      "id": 289,
+      "title": "more Females or males",
+      "content": "If there are more females than males then females must drink, if there are more males than females then males must drink"
+    },
+    {
+      "id": 290,
+      "title": "Slap bum",
+      "content": "Slap the bum of the player on your right"
+    },
+    {
+      "id": 291,
+      "title": "Nasty",
+      "content": "Everyone who hasn't brushed their teeth in the last 24 hours drinks. Then go brush your teeth"
+    },
+    {
+      "id": 292,
+      "title": "Blame game",
+      "content": "Who is the most likely person to betray the group? They must drink"
+    },
+    {
+      "id": 293,
+      "title": "Kiss Every Player",
+      "content": "Kiss Every Player"
+    },
+    {
+      "id": 294,
+      "title": "Bottom's Up",
+      "content": "Everyone except for flat-earthers drinks"
+    },
+    {
+      "id": 295,
+      "title": "Inquisition",
+      "content": "In the following round, you can yell out 'Bullshit' while someone is talking, the currently speaking player must change what they're saying. If they forget, they must drink"
+    },
+    {
+      "id": 296,
+      "title": "Boulder",
+      "content": "you must drink once, and then the player to your left must drink twice, and then the player to their left three times and so on until it comes back to you"
+    },
+    {
+      "id": 297,
+      "title": "Cat owners drink",
+      "content": "Cat owners drink"
+    },
+    {
+      "id": 298,
+      "title": "Alcoholic Flex",
+      "content": "Take any number of shots while everyone watches you"
+    },
+    {
+      "id": 299,
+      "title": "Skinniest jeans",
+      "content": "Whoever is wearing the skinniest jeans must drink. You pick Avatar or IRL"
+    },
+    {
+      "id": 300,
+      "title": "Bamboozled",
+      "content": "Everyone raise their drinks and say cheers, but don't drink"
+    },
+    {
+      "id": 301,
+      "title": "The button clicker",
+      "content": "Master of this instance drinks"
+    },
+    {
+      "id": 302,
+      "title": ":(",
+      "content": "The last person to use the crying Emoji drinks"
+    },
+    {
+      "id": 303,
+      "title": "Gamers",
+      "content": "Go around sharing what game (other than VRChat) you last played. Then vote for the worst one, that player takes a shot"
+    },
+    {
+      "id": 304,
+      "title": "Drink Something New",
+      "content": "Drink something you haven't drunk today"
+    },
+    {
+      "id": 305,
+      "title": "Joker",
+      "content": "Start laughing and continue the game. You may not stop until a card tells someone to drink"
+    },
+    {
+      "id": 306,
+      "title": "Where and how met",
+      "content": "Tell everyone where and how you met the player on your left"
+    },
+    {
+      "id": 307,
+      "title": "Waht",
+      "content": "If yuo cna raed tihs tehn dinrk"
+    },
+    {
+      "id": 308,
+      "title": "If you would...",
+      "content": "If you would have sex with another player take a drink"
+    },
+    {
+      "id": 309,
+      "title": "3",
+      "content": "Everyone with a 3 in their Date of birth drinks (mm/dd/yyyy)"
+    },
+    {
+      "id": 310,
+      "title": "Favorite Hobby",
+      "content": "Tell everyone your favorite hobby then drink"
+    },
+    {
+      "id": 311,
+      "title": "Finally",
+      "content": "Players in a relationship drink"
+    },
+    {
+      "id": 312,
+      "title": "Religious",
+      "content": "Anyone religious drink"
+    },
+    {
+      "id": 313,
+      "title": "Panik!",
+      "content": "Vote for the most depressing player. They take two shots"
+    },
+    {
+      "id": 314,
+      "title": "Dance or Drink",
+      "content": "Dance or take a drink"
+    },
+    {
+      "id": 315,
+      "title": "Kickstarter",
+      "content": "Everyone who didn't drink this game takes two shots"
+    },
+    {
+      "id": 316,
+      "title": "Assert dominance",
+      "content": "T pose for the next round. Drink if you fail"
+    },
+    {
+      "id": 317,
+      "title": "PURGE",
+      "content": "Uninstall 2 apps from your phone. Drink if you can't or won't"
+    },
+    {
+      "id": 318,
+      "title": "GET TO THE CHOPPAH!",
+      "content": "You must talk like Arnold Schwarzenegger for the next two rounds"
+    },
+    {
+      "id": 319,
+      "title": "Hand on crotch",
+      "content": "You must keep one hand on your crotch for a round. Desktop users drink"
+    },
+    {
+      "id": 320,
+      "title": "Most countries",
+      "content": "Whoever has traveled to the most countries must drink"
+    },
+    {
+      "id": 321,
+      "title": "Looking kinda sus there",
+      "content": "Vote for the most suspicious player. They take a shot"
+    },
+    {
+      "id": 322,
+      "title": "SHAME!",
+      "content": "Everyone points at you and repeats 'SHAME!' until you take two shots. Take three shots if you stall for longer than 2 minutes"
+    },
+    {
+      "id": 323,
+      "title": "VETO",
+      "content": "You may cancel one card in the following round"
+    },
+    {
+      "id": 324,
+      "title": "Player to Your Right",
+      "content": "Player to your right must drinks"
+    },
+    {
+      "id": 325,
+      "title": "Portable",
+      "content": "Laptop owners drink"
+    },
+    {
+      "id": 326,
+      "title": "Ok, boomer",
+      "content": "For the next round, people can only react with 'Okay, boomer' to whatever you say. Whoever forgets, takes a shot"
+    },
+    {
+      "id": 327,
+      "title": "Mr. Robot",
+      "content": "Drink if you've seen the TV show 'Mr. Robot'"
+    },
+    {
+      "id": 328,
+      "title": "Quite Polite",
+      "content": "Turn your phone off for the next two rounds or take a shot"
+    },
+    {
+      "id": 329,
+      "title": "Ding Dong",
+      "content": "Name five alternative or slang words for penis in one minute or take two shots"
+    },
+    {
+      "id": 330,
+      "title": "Youngest player drinks",
+      "content": "Youngest player drinks"
+    },
+    {
+      "id": 331,
+      "title": "Roleplay",
+      "content": "For the next two rounds, you must roleplay as your avatar. Drink if you break character"
+    },
+    {
+      "id": 332,
+      "title": "Toxic",
+      "content": "Vote who the most toxic player is. They cannot drink for two rounds to think about their actions"
+    },
+    {
+      "id": 333,
+      "title": "Classic",
+      "content": "Players with Cat-girl avatars drink. (foxes, wolves, etc. count)"
+    },
+    {
+      "id": 334,
+      "title": "Clockwise Compliment",
+      "content": "Starting with you, go round clockwise complimenting each other"
+    },
+    {
+      "id": 335,
+      "title": "Smartest player",
+      "content": "Everyone vote who the smartest player is, they must down their drink"
+    },
+    {
+      "id": 336,
+      "title": "Tebahpla",
+      "content": "Say the alphabet backward or drink"
+    },
+    {
+      "id": 337,
+      "title": "Last Text",
+      "content": "Every player must read their last text out loud or drink"
+    },
+    {
+      "id": 338,
+      "title": "All the Things",
+      "content": "Name an object. The next player adds another object. Go around saying the full list and adding objects until someone doesn't remember. Loser takes a shot"
+    },
+    {
+      "id": 339,
+      "title": "Supporter",
+      "content": "Pick a buddy, they have to say 'YEAH!' after whatever you say for the next round"
+    },
+    {
+      "id": 340,
+      "title": "Alexa...",
+      "content": "Drink if you use an AI assistant"
+    },
+    {
+      "id": 341,
+      "title": "Swipe Swipe Swipe",
+      "content": "Drink if you've used Tinder"
+    },
+    {
+      "id": 342,
+      "title": "Wearing glasses",
+      "content": "Everyone wearing glasses must drink"
+    },
+    {
+      "id": 343,
+      "title": "Player with the most cash",
+      "content": "The player with the most cash on them must drink"
+    },
+    {
+      "id": 344,
+      "title": "Thpeak with a wisp",
+      "content": "Speak with a lisp for one round! If you get caught breaking character... take a shot"
+    },
+    {
+      "id": 345,
+      "title": "Voice of God",
+      "content": "Drink if you use VoiceMeter"
+    },
+    {
+      "id": 346,
+      "title": "Put ya hands up",
+      "content": "Everyone put their hands in the air, the last to do so must drink. Desktop users of course drink"
+    },
+    {
+      "id": 347,
+      "title": "Excuse me?",
+      "content": "For the next 2 rounds, drink milk instead of your alcohol"
+    },
+    {
+      "id": 348,
+      "title": "Tunes!",
+      "content": "Play your phone's ringtone so that others hear your lack of taste. Take a shot if you just come up with excuses"
+    },
+    {
+      "id": 349,
+      "title": "Best Friend",
+      "content": "If your best friend is playing then you must both drink"
+    },
+    {
+      "id": 350,
+      "title": "0.25x",
+      "content": "You must move and talk in slow motion for the next round. Drink if you forget"
+    },
+    {
+      "id": 351,
+      "title": "Apple owners",
+      "content": "Anyone who owns an Apple product must drink"
+    },
+    {
+      "id": 352,
+      "title": "One leg",
+      "content": "Everyone stand on one leg, the first to fall must drink"
+    },
+    {
+      "id": 353,
+      "title": "Focus mode",
+      "content": "Stare at the board for the next round"
+    },
+    {
+      "id": 354,
+      "title": "Boop",
+      "content": "Boop someone's snoot. If they don't boop you back, take a shot and audibly sigh"
+    },
+    {
+      "id": 355,
+      "title": "Compliment me!",
+      "content": "Everyone must compliment you or drink"
+    },
+    {
+      "id": 356,
+      "title": "Pick a side: tea or coffee",
+      "content": "Everyone choose which side they prefer, tea or coffee, the smallest side must all drink"
+    },
+    {
+      "id": 357,
+      "title": "Dyed hair",
+      "content": "Anyone with dyed hair must drink"
+    },
+    {
+      "id": 358,
+      "title": "Touch your toes",
+      "content": "Touch your toes without bending your legs or take a drink"
+    },
+    {
+      "id": 359,
+      "title": "Truth or dare",
+      "content": "Play Truth or Dare"
+    },
+    {
+      "id": 360,
+      "title": "HR",
+      "content": "Assign everyone including yourself a profession. Everyone must roleplay that profession until the next round. Whoever breaks character drinks"
+    },
+    {
+      "id": 361,
+      "title": ":O",
+      "content": "Make yawning sounds for 30 seconds. If anyone yawns, they take a shot"
+    },
+    {
+      "id": 362,
+      "title": "Who are you again?",
+      "content": "Turn Nameplates off for the rest of tonight"
+    },
+    {
+      "id": 363,
+      "title": "Detox",
+      "content": "Drink if you haven't watched anime in the last 3 days"
+    },
+    {
+      "id": 364,
+      "title": "<<",
+      "content": "The direction of turns changes"
+    },
+    {
+      "id": 365,
+      "title": "Rhyme",
+      "content": "Choose a word and then everyone must go round clockwise saying words that rhyme with that word, the first one to fail must drink"
+    },
+    {
+      "id": 366,
+      "title": "Sacrifice",
+      "content": "Someone needs to take two shots. It must be a volunteer. If nobody volunteers, everybody takes three shots"
+    },
+    {
+      "id": 367,
+      "title": "Hackerman",
+      "content": "Everyone with a modded VRChat client drinks"
+    },
+    {
+      "id": 368,
+      "title": "It's their fault",
+      "content": "Drink for every visitor ranked player in the room"
+    },
+    {
+      "id": 369,
+      "title": "Friends!",
+      "content": "Share your Discord with everyone, you must accept all of the friend requests"
+    },
+    {
+      "id": 370,
+      "title": "Lottery",
+      "content": "If you can guess the number of the next card, you can pick someone to take 3 shots. The card number is displayed on this screen"
+    },
+    {
+      "id": 371,
+      "title": "Whistleblower?",
+      "content": "Whistle a famous song. The first person to guess it does not have to drink, everyone else takes a shot"
+    },
+    {
+      "id": 372,
+      "title": "Dog owners drink",
+      "content": "Dog owners drink"
+    },
+    {
+      "id": 373,
+      "title": "Let's hear it",
+      "content": "Describe your ideal partner"
+    },
+    {
+      "id": 374,
+      "title": "T-rex",
+      "content": "You now have little T-rex arms until your next turn! Your elbows are not allowed to leave your torso.  If you forget or they come off, take one shot. Desktop users of course drink"
+    },
+    {
+      "id": 375,
+      "title": "Quote a movie",
+      "content": "Quote a movie, if the player on your left cannot guess the movie they must drink"
+    },
+    {
+      "id": 376,
+      "title": "The next player who wants to leave",
+      "content": "The next player who wants to leave the room must finish their drink"
+    },
+    {
+      "id": 377,
+      "title": "Born in summer",
+      "content": "Anyone born in summer drink"
+    },
+    {
+      "id": 378,
+      "title": "Take off ya clothes",
+      "content": "Choose a player to remove a piece of clothing"
+    },
+    {
+      "id": 379,
+      "title": "Brunettes Drink",
+      "content": "Brunettes drink"
+    },
+    {
+      "id": 380,
+      "title": "First timer",
+      "content": "If this is your first time playing on this world you must drink"
+    },
+    {
+      "id": 381,
+      "title": "Didn't like you anyway",
+      "content": "Remove someone from your friends or take two shots"
+    },
+    {
+      "id": 382,
+      "title": "Whoever left last",
+      "content": "Whoever left the room last must take a drink"
+    },
+    {
+      "id": 383,
+      "title": "Vodka",
+      "content": "Anyone drinking vodka must drink"
+    },
+    {
+      "id": 384,
+      "title": "An announcement",
+      "content": "Make an announcement, then take a shot"
+    },
+    {
+      "id": 385,
+      "title": "Take off ya clothes",
+      "content": "Take off a piece of clothing or drink"
+    },
+    {
+      "id": 386,
+      "title": "Tilt head",
+      "content": "Tilt your head all the way back and take a drink"
+    },
+    {
+      "id": 387,
+      "title": "Good or bad joke",
+      "content": "The player on your right must tell you a joke, you must decide if it's good enough, if it's not they must drink"
+    },
+    {
+      "id": 388,
+      "title": "Beer drinkers",
+      "content": "Anyone drinking beer must drink"
+    },
+    {
+      "id": 389,
+      "title": "Easy Easy",
+      "content": "Repeat the last word of every sentence you say for one round! Forget, and drink"
+    },
+    {
+      "id": 390,
+      "title": "no nativo",
+      "content": "Drink if English isn't your native language"
+    },
+    {
+      "id": 391,
+      "title": "Fishy",
+      "content": "Drink if you have a pet fish"
+    },
+    {
+      "id": 392,
+      "title": "All players must touch you",
+      "content": "All players must touch you, the last to do so must drink"
+    },
+    {
+      "id": 393,
+      "title": "High five",
+      "content": "High five the player to your right and then both take a drink"
+    },
+    {
+      "id": 394,
+      "title": "Tails!",
+      "content": "Everyone with a tailless avatar takes a shot or switches an avatar"
+    },
+    {
+      "id": 395,
+      "title": "Pottymouth",
+      "content": "Every sentence you say for the next round must include at least one swear word. Drink if you fail"
+    },
+    {
+      "id": 396,
+      "title": "Single people",
+      "content": "Single people drink"
+    },
+    {
+      "id": 397,
+      "title": "Put on some clothes",
+      "content": "Players with slutty avatars drink"
+    },
+    {
+      "id": 398,
+      "title": "Selfie and drink",
+      "content": "Take a selfie with the player on your right and then both drink"
+    },
+    {
+      "id": 399,
+      "title": "Shy Bard",
+      "content": "Drink if you have an instrument but never played it on VRChat"
+    },
+    {
+      "id": 400,
+      "title": "Bilingual?",
+      "content": "Take a shot if you use more than one keyboard layout"
+    },
+    {
+      "id": 401,
+      "title": "Compliment Left",
+      "content": "Compliment the person on your left"
+    },
+    {
+      "id": 402,
+      "title": "You're a girl, right?",
+      "content": "Everyone who has been 'trapped' on VRChat drinks"
+    },
+    {
+      "id": 403,
+      "title": "Rule 2",
+      "content": "You can create a rule that players must follow or drink, for example: \"no players touch the floor\" or \"no one say the word what\""
+    },
+    {
+      "id": 404,
+      "title": "Rename",
+      "content": "Anyone can change what the group will call you. Whoever changes your name must first take a shot. This applies for the next two rounds. If you're not called by your new name, the offender drinks"
+    },
+    {
+      "id": 405,
+      "title": "Touch the floor",
+      "content": "Everyone must touch the floor, the last to do so must drink"
+    },
+    {
+      "id": 406,
+      "title": "Our leader",
+      "content": "The master of this instance drinks"
+    },
+    {
+      "id": 407,
+      "title": "Quite Rare",
+      "content": "Drink if your job is also your hobby"
+    },
+    {
+      "id": 408,
+      "title": "Push left",
+      "content": "Push the player on your left"
+    },
+    {
+      "id": 409,
+      "title": "Yarr",
+      "content": "Rum drinkers take a shot!"
+    },
+    {
+      "id": 410,
+      "title": "Animals!",
+      "content": "Go to FurHub and bring back an avatar of your choice. You must wear it for two rounds. You now count as a furry"
+    },
+    {
+      "id": 411,
+      "title": "Fuzzy Duck",
+      "content": "Go around saying 'Fuzzy Duck'. If someone says 'Duzzy' instead, the direction reverses and everyone says 'Duzzy Fuzz'. Anyone can reverse the direction at any point. Take a shot if you screw it up"
+    },
+    {
+      "id": 412,
+      "title": "Public",
+      "content": "Players with a public avatar drink"
+    },
+    {
+      "id": 413,
+      "title": "look down, look up",
+      "content": "Everyone look at the ground and on the count of three look up and look at another player's eyes. Any players making eye contact with each other must drink"
+    },
+    {
+      "id": 414,
+      "title": ":P",
+      "content": "You have to keep your tongue out for the next round (including when drinking)"
+    },
+    {
+      "id": 415,
+      "title": "Bra size",
+      "content": "Girls drink for their bra cup size, aa=0, a=1, b=2, c=3 and so on. If there are no girls, everyone drinks"
+    },
+    {
+      "id": 416,
+      "title": "Zoomers",
+      "content": "Drink if you're in your 20s"
+    },
+    {
+      "id": 417,
+      "title": "Cheers, Kanpai, Salud!",
+      "content": "Go around saying 'Cheers' in different languages. First to run out of languages takes two shots, everyone else takes one"
+    },
+    {
+      "id": 418,
+      "title": "Liquid Bread",
+      "content": "Drink if you're hungry"
+    },
+    {
+      "id": 419,
+      "title": "Much better",
+      "content": "Hide everyone's avatars for one round"
+    },
+    {
+      "id": 420,
+      "title": "Order",
+      "content": "Order something to eat if you haven't done so already this game"
+    },
+    {
+      "id": 421,
+      "title": "Kiss right",
+      "content": "Kiss the player on your right or both take a drink"
+    },
+    {
+      "id": 422,
+      "title": "Rawr",
+      "content": "Players with Furry avatars drink. (Furry is defined as non-human face and/or limbs)"
+    },
+    {
+      "id": 423,
+      "title": "Pale ",
+      "content": "The most pale player must drink. You pick Avatar or IRL"
+    },
+    {
+      "id": 424,
+      "title": "I swear...",
+      "content": "Prove that you are drunk. If the group is not convinced, take a shot"
+    },
+    {
+      "id": 425,
+      "title": "Living on the edge",
+      "content": "Go to your Safety settings and play with 'None' for the next round"
+    },
+    {
+      "id": 426,
+      "title": "Echo! Echo!",
+      "content": "For the next round, you must repeat what everyone is saying. Drink if you forget"
+    },
+    {
+      "id": 427,
+      "title": "Abomination",
+      "content": "Take a shot if you have a Nanachi avatar favorited. Everyone who wears one right now takes two shots"
+    },
+    {
+      "id": 428,
+      "title": "Picture taken",
+      "content": "Everyone who has taken a picture tonight must take a drink"
+    },
+    {
+      "id": 429,
+      "title": "Been in a fight",
+      "content": "Drink if you've ever been in a fight"
+    },
+    {
+      "id": 430,
+      "title": "make out",
+      "content": "Pick a player and make out with them"
+    },
+    {
+      "id": 431,
+      "title": "Riddles",
+      "content": "Tell the player on your right a riddle, if you can't think of one or they guess correctly then you must drink, if they can't figure it out they must drink"
+    },
+    {
+      "id": 432,
+      "title": "Best looking player",
+      "content": "Everyone vote who the best looking player is, they must down their drink"
+    },
+    {
+      "id": 433,
+      "title": "Dollars for the Queen",
+      "content": "Everyone who has ever paid for a Twitch subscription takes a shot"
+    },
+    {
+      "id": 434,
+      "title": "Redheads drink",
+      "content": "Redheads drink"
+    },
+    {
+      "id": 435,
+      "title": "Drinkies!",
+      "content": "Drink if you know the author of this world"
+    },
+    {
+      "id": 436,
+      "title": "Fill and Down",
+      "content": "Fill up your cup and then down it"
+    },
+    {
+      "id": 437,
+      "title": "Silent Treatment",
+      "content": "Everyone who isn't listening to music drinks"
+    },
+    {
+      "id": 438,
+      "title": "Born in winter",
+      "content": "Anyone born in winter drink"
+    },
+    {
+      "id": 439,
+      "title": "Ambidextrous",
+      "content": "Put your left controller in your right hand and vice versa. Keep them like this for two rounds. Desktop users switch keyboard and mouse"
+    },
+    {
+      "id": 440,
+      "title": "Btw I use...",
+      "content": "Linux users drink"
+    },
+    {
+      "id": 441,
+      "title": "Chit chat",
+      "content": "Nobody can mute their microphone for the next round"
+    },
+    {
+      "id": 442,
+      "title": "Time-zoned",
+      "content": "Drink for every timezone in your group"
+    },
+    {
+      "id": 443,
+      "title": "Double Agent",
+      "content": "Everyone using Quest with the link cable drinks"
+    },
+    {
+      "id": 444,
+      "title": "Shhh...",
+      "content": "Vote for the loudest player, they need to stay quiet for the next round"
+    },
+    {
+      "id": 445,
+      "title": "Left right kiss",
+      "content": "The players on your right and left must kiss each other or drink"
+    },
+    {
+      "id": 446,
+      "title": "Ehh?",
+      "content": "Drink if you have an anime waifu"
+    },
+    {
+      "id": 447,
+      "title": "Drink Three Times",
+      "content": "Drink three times"
+    },
+    {
+      "id": 448,
+      "title": "Lonely",
+      "content": "Call someone on Discord. If they don't pick up within 30 seconds, take a shot"
+    },
+    {
+      "id": 449,
+      "title": "Last to raise their drink",
+      "content": "The last person to raise their drink must take a drink"
+    },
+    {
+      "id": 450,
+      "title": "Atheists",
+      "content": "Atheists drink"
+    },
+    {
+      "id": 451,
+      "title": "Bzzzzt... tsss....",
+      "content": "Rift S and Quest users drink out of their microphone shame"
+    },
+    {
+      "id": 452,
+      "title": "Blue and Green",
+      "content": "New user and User ranked players drink"
+    },
+    {
+      "id": 453,
+      "title": "Flex and drink",
+      "content": "Flex and drink"
+    },
+    {
+      "id": 454,
+      "title": "Yikes",
+      "content": "Drink if you're adopted"
+    },
+    {
+      "id": 455,
+      "title": "$$$",
+      "content": "Everyone who spent money on Onlyfans takes a shot"
+    },
+    {
+      "id": 456,
+      "title": "Immersion",
+      "content": "Turn HUD off for the next round"
+    },
+    {
+      "id": 457,
+      "title": "Animal noise",
+      "content": "Every player must make an animal noise and then take a drink"
+    },
+    {
+      "id": 458,
+      "title": "Procrastination",
+      "content": "Drink if you're supposed to have something done but don't"
+    },
+    {
+      "id": 459,
+      "title": "Ever kissed??",
+      "content": "If you've ever kissed one of the other players then you must drink"
+    },
+    {
+      "id": 460,
+      "title": "Name Swap",
+      "content": "Swap names with the player to your right for three rounds.  Whenever ANYBODY calls either of you by your former name they take one sip"
+    },
+    {
+      "id": 461,
+      "title": "Country letter",
+      "content": "Pick a letter. Everyone from a country with this letter in its name takes a shot"
+    },
+    {
+      "id": 462,
+      "title": "Seven",
+      "content": "Go clockwise counting up from 1, but no player can say a multiple of 7 or a number with 7 in it. Instead, they must say \"drink\". When a player says \"drink\" the direction changes. The first player to mess up must drink."
+    },
+    {
+      "id": 463,
+      "title": "Hum a song",
+      "content": "Hum a song, the first player to guess the song can choose someone to drink"
+    },
+    {
+      "id": 464,
+      "title": "Mountain",
+      "content": "Do something to the player on your left (for example flick them or push them) they must do that plus one more thing to the player on their left, keep going round clockwise adding steps until someone forgets one, the player who loses must drink"
+    },
+    {
+      "id": 465,
+      "title": "Mixed drink",
+      "content": "If your drink is mixed then take a drink"
+    },
+    {
+      "id": 466,
+      "title": "Everyone stand up",
+      "content": "Everyone stand up, the last person standing must drink"
+    },
+    {
+      "id": 467,
+      "title": "... Fine!",
+      "content": "Drink if you've ever accepted someone's friend request even though you didn't want to"
+    },
+    {
+      "id": 468,
+      "title": "Pizza or Burger",
+      "content": "Everyone choose which side they prefer, pizza or burgers, the smallest side must all drink"
+    },
+    {
+      "id": 469,
+      "title": "YeAh RiGhT",
+      "content": "For the next round be sarcastic and bratty"
+    },
+    {
+      "id": 470,
+      "title": "Formally dressed",
+      "content": "The most formally dressed person must drink"
+    },
+    {
+      "id": 471,
+      "title": "Drink to forget",
+      "content": "Everyone who played 'The Devouering' world drinks to forget their trauma"
+    },
+    {
+      "id": 472,
+      "title": "Selfcest?",
+      "content": "Take a shot if you know what it's about. Don't explain, they'll get it one day"
+    },
+    {
+      "id": 473,
+      "title": "Do it",
+      "content": "Do whatever the player on your left wants, if you can't then drink"
+    },
+    {
+      "id": 474,
+      "title": "Most buff",
+      "content": "The most buff player must drink"
+    },
+    {
+      "id": 475,
+      "title": "emaN",
+      "content": "Spell your name backward or take a shot"
+    },
+    {
+      "id": 476,
+      "title": "Ain't your real voice",
+      "content": "Everyone who has ever used a Voice Changer on VRChat drinks. Two shots if they're using it right now"
+    },
+    {
+      "id": 477,
+      "title": "Allergies",
+      "content": "Everyone guesses if you are allergic or not. Whoever gets it wrong drinks"
+    },
+    {
+      "id": 478,
+      "title": "Fuck",
+      "content": "You cannot swear for 3 rounds. If you swear then you must drink"
+    },
+    {
+      "id": 479,
+      "title": "3.0",
+      "content": "Everyone with a 3.0 Avatar drinks"
+    },
+    {
+      "id": 480,
+      "title": "Player you've known the longest",
+      "content": "The player you have known the longest must drink"
+    },
+    {
+      "id": 481,
+      "title": "Piercing",
+      "content": "Drink if you have a piercing"
+    },
+    {
+      "id": 482,
+      "title": "a4eb",
+      "content": "Everyone with an unlinked VRChat account drinks"
+    },
+    {
+      "id": 483,
+      "title": "Guilty pleasure",
+      "content": "Say your guilty pleasure. Or drink"
+    },
+    {
+      "id": 484,
+      "title": "Past midnight",
+      "content": "Drink if it's past midnight"
+    },
+    {
+      "id": 485,
+      "title": "Global Warming",
+      "content": "Drink if you drive a car"
+    },
+    {
+      "id": 486,
+      "title": "Oh... ehm...",
+      "content": "Quote any text that appears on the world loading screen. Take a shot if you cannot"
+    },
+    {
+      "id": 487,
+      "title": "One-legged drink",
+      "content": "Stand on one leg and drink"
+    },
+    {
+      "id": 488,
+      "title": "Small group",
+      "content": "If the current group is less than 4 people, everyone drinks"
+    },
+    {
+      "id": 489,
+      "title": "Insult in front",
+      "content": "Insult the player in front of you"
+    },
+    {
+      "id": 490,
+      "title": "Players with tattoos drink",
+      "content": "Players with tattoos drink"
+    },
+    {
+      "id": 491,
+      "title": "You choose - Nicest eyes",
+      "content": "You choose which player has the nicest eyes, they must drink"
+    },
+    {
+      "id": 492,
+      "title": "Content Creators",
+      "content": "Everyone who made a world or avatar drinks"
+    },
+    {
+      "id": 493,
+      "title": "Focus",
+      "content": "Repeat the last sentence the player on your right said. Drink if you don't remember"
+    },
+    {
+      "id": 494,
+      "title": "Seeing double",
+      "content": "Everyone must drink double for one round"
+    },
+    {
+      "id": 495,
+      "title": "KING",
+      "content": "command each player to do anything you want, if they cannot they must drink"
+    },
+    {
+      "id": 496,
+      "title": "It's just a game, dude",
+      "content": "Take a shot for every person not focusing on the game"
+    },
+    {
+      "id": 497,
+      "title": "Paralysis Demons",
+      "content": "You may not move for the next round. Everyone else must wear a monster-like avatar. Drink once you can move again"
+    },
+    {
+      "id": 498,
+      "title": "Shortest player",
+      "content": "The shortest player must sit on the floor for one round"
+    },
+    {
+      "id": 499,
+      "title": "On the edge",
+      "content": "Drink if you have work in the morning"
+    },
+    {
+      "id": 500,
+      "title": "Cash Cry Fire",
+      "content": "In your menu, pick an Emoji. The player next to you repeats that emoji and adds another one, repeat until someone forgets one"
+    },
+    {
+      "id": 501,
+      "title": "Uhh...",
+      "content": "For the next round, you have to hesitate for a couple of seconds with an 'Uh...' sound before talking. Drink if you forget"
+    },
+    {
+      "id": 502,
+      "title": "Weakest drink",
+      "content": "The player with the weakest drink must take a drink"
+    },
+    {
+      "id": 503,
+      "title": "Every letter drink",
+      "content": "Drink for every letter in your name"
+    },
+    {
+      "id": 504,
+      "title": "Selective Focus",
+      "content": "For the next round, you have to say 'Cheers!' whenever someone references alcohol. You don't have to drink. If you forget, you take a shot"
+    },
+    {
+      "id": 505,
+      "title": "Last card memory",
+      "content": "Drink if you can't remember your last card"
+    },
+    {
+      "id": 506,
+      "title": "About time...",
+      "content": "Players with an E-boy avatars drink"
+    },
+    {
+      "id": 507,
+      "title": "Pee break!",
+      "content": "Let's pause for a sec, I gotta go pee"
+    },
+    {
+      "id": 508,
+      "title": "Drinking Hours",
+      "content": "Drink if it's between 7 and 10 PM"
+    },
+    {
+      "id": 509,
+      "title": "Vive vibe",
+      "content": "Vive users drink"
+    },
+    {
+      "id": 510,
+      "title": "Silly walk",
+      "content": "Everyone must do a silly walk and then drink"
+    },
+    {
+      "id": 511,
+      "title": "Nicknames",
+      "content": "Everyone must call players by their FULL USERNAME for the next three rounds, drink if you forget"
+    },
+    {
+      "id": 512,
+      "title": "A",
+      "content": "Everyone with the letter 'A' in their username drinks"
+    },
+    {
+      "id": 513,
+      "title": "One syllable name",
+      "content": "Anyone with a one-syllable name must drink"
+    },
+    {
+      "id": 514,
+      "title": "Double trouble",
+      "content": "Draw two more cards, you have to complete both"
+    },
+    {
+      "id": 515,
+      "title": "Invite +",
+      "content": "You and another player you pick need to invite someone to this world"
+    },
+    {
+      "id": 516,
+      "title": "Males drink",
+      "content": "Males drink"
+    },
+    {
+      "id": 517,
+      "title": "You choose - best dressed",
+      "content": "You choose which player is best dressed, they must drink"
+    },
+    {
+      "id": 518,
+      "title": "2 player kiss",
+      "content": "Pick two players, they have to kiss each other or both take a drink"
+    },
+    {
+      "id": 519,
+      "title": "Attention",
+      "content": "Stand in the middle of the group for the next round"
+    },
+    {
+      "id": 520,
+      "title": "Drink it away",
+      "content": "Anyone who complained about their headset this game drinks"
+    },
+    {
+      "id": 521,
+      "title": "No truths",
+      "content": "You can't tell the truth for a whole round, Drink if anyone catches you telling the truth"
+    },
+    {
+      "id": 522,
+      "title": "I'll give you a reason",
+      "content": "The saddest player drinks"
+    },
+    {
+      "id": 523,
+      "title": "You make me sick",
+      "content": "The player with the longest VRChat session drinks and thinks about their life. Others silently judge them"
+    },
+    {
+      "id": 524,
+      "title": "Chill",
+      "content": "Everyone take a 5 min break from the game, drink some water"
+    },
+    {
+      "id": 525,
+      "title": "Spoooky",
+      "content": "Drink if you believe in ghosts"
+    },
+    {
+      "id": 526,
+      "title": "I WANT TO GO BACK TO MONKEY!",
+      "content": "You must make monkey noises throughout your sentences for one round. Drink if you finish a sentence without a monkey noise in it"
+    },
+    {
+      "id": 527,
+      "title": "SHEEEEEEEESH",
+      "content": "The person able to produce the highest Sheesh picks someone to drink"
+    },
+    {
+      "id": 528,
+      "title": "You're popular now!",
+      "content": "Every VRC+ user has to set their profile picture to a picture of you! Or they could take two shots. Cause... they don't like you... It's up to them"
+    },
+    {
+      "id": 529,
+      "title": "FLATLINED?! POG",
+      "content": "Drink if you've ever streamed with a heart monitor"
+    },
+    {
+      "id": 530,
+      "title": "Now that's pretty POGGERS",
+      "content": "You have to call things poggers for the next round, or drink if you can't take it anymore"
+    },
+    {
+      "id": 531,
+      "title": "8ball anyone?",
+      "content": "The best person at VRChat Pool in this lobby drinks"
+    },
+    {
+      "id": 532,
+      "title": "Ewww",
+      "content": "The player with the least attractive avatar drinks"
+    },
+    {
+      "id": 533,
+      "title": "Guess",
+      "content": "Guess how many people in this lobby would hug you. Drink if you're not correct"
+    },
+    {
+      "id": 534,
+      "title": "Made for this",
+      "content": "Everyone who is wearing an avatar they made drinks"
+    },
+    {
+      "id": 535,
+      "title": "You're gonna get sick",
+      "content": "Everyone with a barefoot avatar drinks"
+    },
+    {
+      "id": 536,
+      "title": "Admit it",
+      "content": "Drink if you've watched a questionable VRChat video. Drink twice if you made the video"
+    },
+    {
+      "id": 537,
+      "title": "Real Talk",
+      "content": "Let's just sit down for a while and think about what we're doing here"
+    },
+    {
+      "id": 538,
+      "title": "Lucky you",
+      "content": "You can skip 3 shots"
+    },
+    {
+      "id": 539,
+      "title": "Your pick",
+      "content": "Just pick someone, they need to drink"
+    },
+    {
+      "id": 540,
+      "title": "Classic",
+      "content": "Everyone with their mirrors disabled drinks!"
+    },
+    {
+      "id": 541,
+      "title": "Hands",
+      "content": "Everyone with their hands visible drinks!"
+    },
+    {
+      "id": 542,
+      "title": "I'm watching you",
+      "content": "Pick someone, they have to drink every time they look at you for the next round"
+    },
+    {
+      "id": 543,
+      "title": "Vive or Rift?",
+      "content": "Pick someone, if they are using a Vive or Oculus, they have to drink. If not, the person who picked them drinks"
+    },
+    {
+      "id": 544,
+      "title": "Hey, you!",
+      "content": "You can choose to either drink twice, or ask someone else to drink thrice. If they refuse, you must both drink once each."
+    },
+    {
+      "id": 545,
+      "title": "Pump it up",
+      "content": "Everyone who has played VR rhythm game 'Beat Saber' must drink"
+    },
+    {
+      "id": 546,
+      "title": "You're a wizard, Harry",
+      "content": "Pick one player and tell them they are a wizard. The other players must then ask the wizard to cast spells on them and if the player can't guess what spell was cast, they have to drink"
+    },
+    {
+      "id": 547,
+      "title": "Get your ass in the game",
+      "content": "Take a shot if you've left VRChat for more than 30 mins today"
+    },
+    {
+      "id": 548,
+      "title": "The worst thing I've ever seen",
+      "content": "Say something bad, the next person must say something worse than what was just said. First to fail drinks"
+    },
+    {
+      "id": 549,
+      "title": "Ace of Spades",
+      "content": "Drink if you have a tattoo on your right arm, drink twice if it's an ace of spades"
+    },
+    {
+      "id": 550,
+      "title": "Google it...",
+      "content": "Pick a word. Anyone who has ever googled it must drink"
+    },
+    {
+      "id": 551,
+      "title": "Wiggle wiggle",
+      "content": "Everyone wiggles their hips then takes a shot"
+    },
+    {
+      "id": 552,
+      "title": "Hear No Evil, See No Evil, Speak No Evil",
+      "content": "Those that don't have their volume slider at zero drink. Those that do drink twice"
+    },
+    {
+      "id": 553,
+      "title": "Penguin Dance",
+      "content": "Everyone does the Penguin Dance. If you don't know how to, drink!"
+    },
+    {
+      "id": 554,
+      "title": "Favorite Anime Character",
+      "content": "Everyone must tell you their favorite anime character and then drink"
+    },
+    {
+      "id": 555,
+      "title": "I'm Batman",
+      "content": "Pick someone, they have to say 'I'm Batman' every time they look at you for the next round"
+    },
+    {
+      "id": 556,
+      "title": "Time to get a pet?",
+      "content": "Drink if you have a pet in real life. If not, take a shot of your choice"
+    },
+    {
+      "id": 557,
+      "title": "Yikes",
+      "content": "Drink if your avatar can remove their clothes"
+    },
+    {
+      "id": 558,
+      "title": "The most interesting man in the world",
+      "content": "Make a toast and tell everyone what you did that day"
+    },
+    {
+      "id": 559,
+      "title": "What's your favorite color?",
+      "content": "Everyone tells their favorite color, then drink if it is not your favorite color"
+    },
+    {
+      "id": 560,
+      "title": "Growl like an animal",
+      "content": "Growl like an animal, then take a drink"
+    },
+    {
+      "id": 561,
+      "title": "VRChatters",
+      "content": "Drink for every time you saw someone from VRChat in real life (not yourself)"
+    },
+    {
+      "id": 562,
+      "title": "What's your name?",
+      "content": "The player that does not go by their real name must drink"
+    },
+    {
+      "id": 563,
+      "title": "Selfie session",
+      "content": "Take two selfies with the player to your right. Tweet it with #VRChatCringe. Drink twice if you don't have Twitter"
+    },
+    {
+      "id": 564,
+      "title": "Group hug, briefly",
+      "content": "Everyone grab shoulders and enjoy the moment. You all then get to take 1 shot each!"
+    },
+    {
+      "id": 565,
+      "title": "Catchphrase",
+      "content": "Pick a catchphrase for someone and they say it as much as possible, or drink"
+    },
+    {
+      "id": 566,
+      "title": "That's a nice avatar you got there...",
+      "content": "If the person on your left has an interesting avatar, point it out, and then both drink"
+    },
+    {
+      "id": 567,
+      "title": "Worst pick up line",
+      "content": "Go round clockwise saying the worst pick up lines you can think of"
+    },
+    {
+      "id": 568,
+      "title": "VRChat",
+      "content": "if someone says VRChat everyone must take a sip of their drink"
+    },
+    {
+      "id": 569,
+      "title": "Nose",
+      "content": "For the next round, you can only press buttons on your controller with your nose"
+    },
+    {
+      "id": 570,
+      "title": "One more time",
+      "content": "The last person to take a shot drinks again"
+    },
+    {
+      "id": 571,
+      "title": "Gentleman's game",
+      "content": "The gentlemen in the room must all drink, for every lady-like gamer present"
+    },
+    {
+      "id": 572,
+      "title": "Most creative",
+      "content": "Everyone vote who the most creative player is, they must drink"
+    },
+    {
+      "id": 573,
+      "title": "Rabbit Hole",
+      "content": "You must answer any question asked of you with another question for one round"
+    },
+    {
+      "id": 574,
+      "title": "Cigarettes or Alcohol?",
+      "content": "The person to your left asks if you prefer cigarettes or alcohol, say one and drink. If they ask what kind of cigarettes/alcohol then answer them truthfully"
+    },
+    {
+      "id": 575,
+      "title": "Best date",
+      "content": "Describe your best date in one word only!"
+    },
+    {
+      "id": 576,
+      "title": "Alcoholic",
+      "content": "The player who has drunk the most alcohol in VRChat must drink"
+    },
+    {
+      "id": 577,
+      "title": "Boom",
+      "content": "For the next round, everyone must say 'BOOM!' after each new card is pulled. The last to do so drinks"
+    },
+    {
+      "id": 578,
+      "title": "I have a question",
+      "content": "Set a timer. You can only ask yes or no questions for the next 5 minutes. If you ask any other type of question you must drink"
+    },
+    {
+      "id": 579,
+      "title": "Ya momma",
+      "content": "If someone here has met your mother, drink"
+    },
+    {
+      "id": 580,
+      "title": "The floor is not lava",
+      "content": "Everyone who fell off the map this game drinks"
+    },
+    {
+      "id": 581,
+      "title": "YOU LAUGH - YOU DRINK",
+      "content": "If you laugh at anything in the next round, you have to drink"
+    },
+    {
+      "id": 582,
+      "title": "Take a knee",
+      "content": "You must kneel down and bow your head for a round. Desktop users drink"
+    },
+    {
+      "id": 583,
+      "title": "Top 3",
+      "content": "Choose a topic, every player must name their top 3 for that topic"
+    },
+    {
+      "id": 584,
+      "title": "No one cares",
+      "content": "Choose a player to tell everyone why no one cares about them. The player you chose drinks"
+    },
+    {
+      "id": 585,
+      "title": "Banned from VRChat",
+      "content": "If you have been banned from VRChat you drink 2 shots"
+    },
+    {
+      "id": 586,
+      "title": "You're famous!",
+      "content": "The player of your choice must drink 2 shots, if you choose yourself then you must drink 3 shots"
+    },
+    {
+      "id": 587,
+      "title": "Next speaker",
+      "content": "The next person to speak must finish their drink"
+    },
+    {
+      "id": 588,
+      "title": "The one that got away",
+      "content": "Drink if you've ever had a crush on someone in VRChat, take two shots if they are here right now"
+    },
+    {
+      "id": 589,
+      "title": "Proud Boy",
+      "content": "Tell everyone what your biggest VRChat achievement is, then drink"
+    },
+    {
+      "id": 590,
+      "title": "Connected Universe",
+      "content": "Drink for every avatar that has something in common with yours (like same creator)"
+    },
+    {
+      "id": 591,
+      "title": "Famous avatar name",
+      "content": "Drink for every famous avatar name in the room who is also drinking (like game characters)"
+    },
+    {
+      "id": 592,
+      "title": "Pizza",
+      "content": "Everyone must talk about pizza for the next round. First to run out of things to say about pizza drinks"
+    },
+    {
+      "id": 593,
+      "title": "The floor is lava",
+      "content": "Everyone must stay on their chair for the next round. If you touch the ground you must drink"
+    },
+    {
+      "id": 594,
+      "title": "Mateys!",
+      "content": "Say 'ahoy' and drink"
+    },
+    {
+      "id": 595,
+      "title": "Sorry",
+      "content": "Apologize to the closest player for something you did wrong"
+    },
+    {
+      "id": 596,
+      "title": "Goodbye, cruel world!",
+      "content": "Take a shot and say goodbye to the world while jumping into the void"
+    },
+    {
+      "id": 597,
+      "title": "Those VRChat drunks",
+      "content": "Go and yell out the window IRL. Drink if you cannot or are unwilling to do so"
+    },
+    {
+      "id": 598,
+      "title": "Have you done this before?",
+      "content": "Name five ways to kill someone without getting caught"
+    },
+    {
+      "id": 599,
+      "title": "Drinking rules",
+      "content": "For the next round we're changing the drinking rules, go ahead and explain them to us"
+    },
+    {
+      "id": 600,
+      "title": "Off to bed!",
+      "content": "Put your headset on the table and lay down for 2 minutes"
+    },
+    {
+      "id": 601,
+      "title": "Can we fight?",
+      "content": "If you want to fight someone, you must drink"
+    },
+    {
+      "id": 602,
+      "title": "Handshake",
+      "content": "For a round you must say 'handshake' at the start of every sentence. Drink if you forget"
+    },
+    {
+      "id": 603,
+      "title": "Turn the lights off!",
+      "content": "Everyone must turn their lights off or drink"
+    },
+    {
+      "id": 604,
+      "title": "Hey there Delilah",
+      "content": "Everyone who has a female friend named Delilah drinks"
+    },
+    {
+      "id": 605,
+      "title": "Fitspiration",
+      "content": "Everyone that likes or is currently working out drinks"
+    },
+    {
+      "id": 606,
+      "title": "Lovesick",
+      "content": "Drink if you've ever been friendzoned"
+    },
+    {
+      "id": 607,
+      "title": "Call Center",
+      "content": "If you get a call this game, you must answer with a nice and cute UwU"
+    },
+    {
+      "id": 608,
+      "title": "Can I have this dance?",
+      "content": "Pick the person you want to dance with, they must dance with you for one round"
+    },
+    {
+      "id": 609,
+      "title": "You",
+      "content": "Drink if you were the last person to join a room"
+    },
+    {
+      "id": 610,
+      "title": "Escaping the Matrix, are we?",
+      "content": "In the next round, take a shot every time someone takes their headset off"
+    },
+    {
+      "id": 611,
+      "title": "Who are you?",
+      "content": "For the rest of the game, no one can use your name. Everyone else must refer to you as 'who are you?'. If anyone uses your name, they drink"
+    },
+    {
+      "id": 612,
+      "title": "Bob Ross",
+      "content": "For the next round, you have to include the phrase 'happy little' in every sentence. Drink if you fail"
+    },
+    {
+      "id": 613,
+      "title": "Whisper",
+      "content": "From now on everyone must whisper and the first to talk must drink"
+    },
+    {
+      "id": 614,
+      "title": "Childhood memory",
+      "content": "Share a childhood memory with everyone, then drink"
+    },
+    {
+      "id": 615,
+      "title": "I'm a kitty!",
+      "content": "You must keep saying 'meow' for the next round"
+    },
+    {
+      "id": 616,
+      "title": "Upside down",
+      "content": "Hold your drink upside down and take a sip if it falls over then finish that drink and one more"
+    },
+    {
+      "id": 617,
+      "title": "Golly gosh",
+      "content": "The player with the oldest account drinks"
+    },
+    {
+      "id": 618,
+      "title": "Rise and shine",
+      "content": "The earliest to wake up this morning must take a shot"
+    },
+    {
+      "id": 619,
+      "title": "Random Sounds",
+      "content": "Every time you are speaking for the next round say a random sound, example *bloop* or *meow* or *ker-ching* etc. Drink if you forget"
+    },
+    {
+      "id": 620,
+      "title": "Too many to choose",
+      "content": "Everyone must change avatars in sequence. If anyone repeats an avatar or doesn't have a new one take a shot"
+    },
+    {
+      "id": 621,
+      "title": "Aww, you're so cute",
+      "content": "If someone calls someone else cute, they must drink. If the accusation is denied, the accuser must drink"
+    },
+    {
+      "id": 622,
+      "title": "If you were a teacher...",
+      "content": "If you were a teacher, what subject would you teach? The most random subject must drink"
+    },
+    {
+      "id": 623,
+      "title": "VRChat in 5 years",
+      "content": "What will VRChat look like in 5 years? The funniest answer must drink"
+    },
+    {
+      "id": 624,
+      "title": "Weirdest obsession",
+      "content": "The person with the weirdest obsession must drink"
+    },
+    {
+      "id": 625,
+      "title": "Why so Serious?",
+      "content": "The most serious person must drink"
+    },
+    {
+      "id": 626,
+      "title": "Fanfiction",
+      "content": "Take a shot if you have read VRChat fanfiction"
+    },
+    {
+      "id": 627,
+      "title": "Hop",
+      "content": "Wiggle your head a bit and drink a shot if you get dizzy"
+    },
+    {
+      "id": 628,
+      "title": "Mild or Wild",
+      "content": "Choose mild or wild. Mild is to take a shot, wild is to kiss someone"
+    },
+    {
+      "id": 629,
+      "title": "Who's the daddy?",
+      "content": "Anyone with kids drinks, if you have no kids drink twice"
+    },
+    {
+      "id": 630,
+      "title": "Pinky promise?",
+      "content": "Pinky promise to not drink anymore tonight"
+    },
+    {
+      "id": 631,
+      "title": "Lucky shirt",
+      "content": "Everyone who's wearing a green shirt takes a shot"
+    },
+    {
+      "id": 632,
+      "title": "Miles away",
+      "content": "Remind the user to your left of how far they are from you in miles, drink if they're further than 100 miles (about 160km) away"
+    },
+    {
+      "id": 633,
+      "title": "The best day of my life",
+      "content": "Everyone who is single drinks twice"
+    },
+    {
+      "id": 634,
+      "title": "Washing your hands",
+      "content": "Wash your hands in the bathroom sink, drink after you wash them"
+    },
+    {
+      "id": 635,
+      "title": "Insanity",
+      "content": "The player who is most insane drinks"
+    },
+    {
+      "id": 636,
+      "title": "Drink for the dead",
+      "content": "Drink for those you've lost"
+    },
+    {
+      "id": 637,
+      "title": "Deadman walking",
+      "content": "Anyone whose character is dead must drink"
+    },
+    {
+      "id": 638,
+      "title": "We love you too",
+      "content": "Everyone drink if they have ever had a friend request from someone who is in this party, but you have never accepted"
+    },
+    {
+      "id": 639,
+      "title": "Drink off the floor",
+      "content": "Drink off the floor"
+    },
+    {
+      "id": 640,
+      "title": "Mimic",
+      "content": "Mimic the player to your left for the next round. Drink if you can't keep up"
+    },
+    {
+      "id": 641,
+      "title": "Couples drink",
+      "content": "Couples must kiss and the last couple to do so drinks"
+    },
+    {
+      "id": 642,
+      "title": "In a world...",
+      "content": "For the next round, you must talk like a movie trailer announcer"
+    },
+    {
+      "id": 643,
+      "title": "I knew it",
+      "content": "The last person to say they're gay drinks"
+    },
+    {
+      "id": 644,
+      "title": "Ayy LMAO",
+      "content": "Drink if you've ever said 'LMAO' in real life"
+    },
+    {
+      "id": 645,
+      "title": "Famous",
+      "content": "ake a shot if you've been featured in a Fandom wiki"
+    },
+    {
+      "id": 646,
+      "title": "What's your favorite anime?",
+      "content": "Take a shot if it isn't Cowboy Bebop"
+    },
+    {
+      "id": 647,
+      "title": "Get on my level",
+      "content": "Drink if you're over 6 feet tall"
+    },
+    {
+      "id": 648,
+      "title": "666",
+      "content": "The whole group must take 6 collective shots, you decide how to divide them"
+    },
+    {
+      "id": 649,
+      "title": "Good boy!",
+      "content": "Everyone who has ever done petplay takes a shot"
+    },
+    {
+      "id": 650,
+      "title": "What are you looking at?",
+      "content": "Everyone looking into a mirror right now takes a shot"
+    },
+    {
+      "id": 651,
+      "title": "Mmmmm...",
+      "content": "Take an audible sip of your drink"
+    },
+    {
+      "id": 652,
+      "title": "Almost real",
+      "content": "Anyone with a haptic vest or face tracking takes two shots"
+    },
+    {
+      "id": 653,
+      "title": "Wait, that's illegal",
+      "content": "The Copyright police is here! Drink if you've been to the Movies and Chill world"
+    },
+    {
+      "id": 654,
+      "title": "You wish",
+      "content": "Name something you'd like to do in VRChat but haven't been able to"
+    },
+    {
+      "id": 655,
+      "title": "Don't be shy",
+      "content": "Tell everyone what your biggest turn-on is and then drink"
+    },
+    {
+      "id": 656,
+      "title": "Math Quiz!",
+      "content": "Pick someone and ask them a math question in the following format: A + B * C, you pick the A, B, and C numbers. The chosen player must drink while they think"
+    },
+    {
+      "id": 657,
+      "title": "I um... I'm a little shy",
+      "content": "For the next round, you are not allowed to look at people while talking to them"
+    },
+    {
+      "id": 658,
+      "title": "McDeal",
+      "content": "For the next round, Refer to everyone as Mc<their_name> for example \"McJerry\""
+    },
+    {
+      "id": 659,
+      "title": "Topper",
+      "content": "Whatever story or feat the player you pick tells or does, you must top it"
+    },
+    {
+      "id": 660,
+      "title": "Cat Lady",
+      "content": "All cat owners give 1 drink for each cat they have"
+    },
+    {
+      "id": 661,
+      "title": "Psychiatrist",
+      "content": "Describe an embarrassing personal moment and choose someone to analyze it. Both of you drink"
+    },
+    {
+      "id": 662,
+      "title": "Spit it out",
+      "content": "Drink if you are attracted to someone in the group"
+    },
+    {
+      "id": 663,
+      "title": "Eww",
+      "content": "Take a shot of either ketchup or mustard, or finish your drink"
+    },
+    {
+      "id": 664,
+      "title": "Where's my charger?",
+      "content": "The person with the lowest phone battery drinks. Anyone without a phone or with a 100% takes 3 shots"
+    },
+    {
+      "id": 665,
+      "title": "Spicy",
+      "content": "Pick someone and guess the color of their underwear. If you get it wrong take a shot. Everyone drinks if they're not wearing underwear"
+    },
+    {
+      "id": 666,
+      "title": "Oh my...",
+      "content": "Everyone votes on who the biggest asshole is. That person takes a shot"
+    },
+    {
+      "id": 667,
+      "title": "Check please!",
+      "content": "If you've ever dated someone for their money take a shot"
+    },
+    {
+      "id": 668,
+      "title": "Filler",
+      "content": "For the next round, everyone must use the phrase 'ya know' in every sentence. Drink if you fail"
+    },
+    {
+      "id": 669,
+      "title": "Couldn't wait?",
+      "content": "The person who has been here the longest must drink"
+    },
+    {
+      "id": 670,
+      "title": "Miss you",
+      "content": "Tell us someone you wished was here right now, and then drink"
+    },
+    {
+      "id": 671,
+      "title": "It is a real job, okay?",
+      "content": "Drink if you are a mod or admin in any Discord servers"
+    },
+    {
+      "id": 672,
+      "title": "Get out! also pls no ban",
+      "content": "Take 5 shots if you're an employee of VRChat Inc."
+    },
+    {
+      "id": 673,
+      "title": "You need a break",
+      "content": "If you have ever had a dream where you were in VRChat, drink"
+    },
+    {
+      "id": 674,
+      "title": "DeviantArt?",
+      "content": "Drink if you have drawn VRChat fan art"
+    },
+    {
+      "id": 675,
+      "title": "Poetry",
+      "content": "You may now only speak in rhyme for the rest of the game. If you don't or can't, drink"
+    },
+    {
+      "id": 676,
+      "title": "VRC Friends",
+      "content": "Drink if you have more than 50 friends in VRChat"
+    },
+    {
+      "id": 677,
+      "title": "VRC Rant",
+      "content": "Name something you don't like about VRChat then drink in frustration"
+    },
+    {
+      "id": 678,
+      "title": "VRC RP",
+      "content": "Take a shot if you've ever roleplayed in VRChat"
+    },
+    {
+      "id": 679,
+      "title": "People these days",
+      "content": "Drink if you think people spend too much time in VRChat"
+    },
+    {
+      "id": 680,
+      "title": "Cash well spent?",
+      "content": "Finish your drink if you have purchased an avatar from the VRChat store"
+    },
+    {
+      "id": 681,
+      "title": "It's not what it looks like, mom",
+      "content": "Drink if you've ever had to explain VRChat to someone who doesn't play it"
+    },
+    {
+      "id": 682,
+      "title": "Oh that's neat",
+      "content": "Drink if you've ever imported a model into VRChat"
+    },
+    {
+      "id": 683,
+      "title": "Lag much?",
+      "content": "Drink if you have been in a room with more than 100 people"
+    },
+    {
+      "id": 684,
+      "title": "We'll change that",
+      "content": "Take 3 shots if you haven't struggled emotionally in the last month"
+    },
+    {
+      "id": 685,
+      "title": "Endgame?",
+      "content": "Take a shot for every year you have been married"
+    },
+    {
+      "id": 686,
+      "title": "Where's the Lamb Sauce?",
+      "content": "Roleplay Gordon Ramsey for the next round, drink each time you forget"
+    },
+    {
+      "id": 687,
+      "title": "I'm Skibidi-done",
+      "content": "Pick a person, everyone has to say Skibidi- before their name for the next two rounds, everyone who forgets drinks. (including the Skibidi-person)"
+    },
+    {
+      "id": 688,
+      "title": "Inter... vention?",
+      "content": "Drink for every VRChat group you are in. Read their names out loud, group then decides whether you take one more shot"
+    },
+    {
+      "id": 689,
+      "title": "pls buy VBux",
+      "content": "Finish most of your remaining drink if you have ever bought VRChat Credits"
+    },
+    {
+      "id": 690,
+      "title": "Distance",
+      "content": "The person who is currently furthest away from you IRL takes a shot"
+    },
+    {
+      "id": 691,
+      "title": "Language Swap",
+      "content": "For the next round, you must speak in a language other than your native one. Drink if you revert back to your native language"
+    },
+    {
+      "id": 692,
+      "title": "Avatar Freeze",
+      "content": "Hold your current pose for 30 seconds. Drink if you move before the time's up"
+    },
+    {
+      "id": 693,
+      "title": "Emote Only",
+      "content": "For the next round, you can only communicate using emotes or gestures. Take a drink if you use words"
+    },
+    {
+      "id": 694,
+      "title": "Impostor O.O",
+      "content": "Imitate another player's voice for one round. Drink if others can't guess who you're impersonating"
+    },
+    {
+      "id": 695,
+      "title": "Favorite Memory",
+      "content": "Go around the group and share a favorite VRChat memory. Drink if you can't think of one within 10 seconds"
+    },
+    {
+      "id": 696,
+      "title": "Would You Rather",
+      "content": "Pose a 'Would you rather' question to the group. After everyone answers, anyone in the minority drinks"
+    },
+    {
+      "id": 697,
+      "title": "Cultural Exchange",
+      "content": "Share one interesting fact about your country or culture. Anyone who has heard the fact before can shout 'Drink' and you must take a drink"
+    },
+    {
+      "id": 698,
+      "title": "Unique Talent",
+      "content": "Show off a unique talent or skill you have in VR or IRL. Drink if you can't think of one or decide to pass"
+    },
+    {
+      "id": 699,
+      "title": "Avatar History",
+      "content": "Explain the story behind your current avatar. The group drinks if they collectively decide it's a cool story; otherwise, you drink"
+    },
+    {
+      "id": 700,
+      "title": "Guilty Pleasure",
+      "content": "Share a guilty pleasure (can be a hobby, show, etc.). Anyone with a similar guilty pleasure drinks"
+    },
+    {
+      "id": 701,
+      "title": "Dream VR Experience",
+      "content": "Describe your dream VR experience or feature you wish existed. Anyone who'd like to see that too takes a drink"
+    },
+    {
+      "id": 702,
+      "title": "Favorite Game",
+      "content": "Go around sharing your favorite non-VR game and why you love it. Drink if someone else already picked your favorite game"
+    },
+    {
+      "id": 703,
+      "title": "VR Bucket List",
+      "content": "Share one thing you want to do or achieve in VRChat before you stop playing. Anyone else who wants to do the same drinks"
+    },
+    {
+      "id": 704,
+      "title": "Karaoke Time",
+      "content": "Sing a few lines of your favorite song. Anyone who recognizes it joins in, and anyone who doesn't must drink"
+    },
+    {
+      "id": 705,
+      "title": "Most Embarrassing Moment",
+      "content": "Tell the group about an embarrassing moment you've had. Anyone who laughs at your story drinks; if no one laughs, you drink"
+    }
+  ]
+}
