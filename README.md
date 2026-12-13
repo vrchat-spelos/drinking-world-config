@@ -30,6 +30,7 @@ A card's **ID is its position** in the list, and the world syncs only the ID bet
 - **Never delete or reorder** a card. To take one out of play, add `"retired": true`. To fix one urgently, replace its text.
 - `id` must equal the card's position, counting from 0. CI checks this, so a moved card fails instead of silently shifting every card after it.
 - A title is one line, up to 60 characters. Text is up to 400 characters and may have line breaks. Neither may start or end with a space.
+  - Leave out the full stop at the end; an ellipsis (`...`) is fine. This is a warning, not an error.
   - In the world, both texts shrink to fit their box, so long text gets small rather than cut off.
   - The limits are a margin over the longest current card: 40 and 247 characters.
 - `InspectorUsernames` lists the VRChat display names that see the in-world debug panel.

@@ -110,6 +110,14 @@ public class CheckerTests
     }
 
     [Fact]
+    public void A_full_stop_at_the_end_is_a_warning_but_an_ellipsis_is_not()
+    {
+        var issues = Checker.Check(Source(("Title.", "Drink."), ("Back in my day...", "We all drink..."))).Issues;
+        Assert.Equal(["/Cards/0/title", "/Cards/0/content"],
+            issues.Where(issue => issue.Severity == Severity.Warning).Select(issue => issue.Location));
+    }
+
+    [Fact]
     public void Removing_a_published_card_is_an_error()
     {
         string published = Source(("A", "a"), ("B", "b"));

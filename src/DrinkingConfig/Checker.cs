@@ -58,6 +58,15 @@ public static class Checker
         return new CheckResult(issues, config);
     }
 
+    // House style: no full stop at the end. An ellipsis ("Back in my day...") is fine.
+    private static void CheckEnding(string text, string at, List<Issue> issues)
+    {
+        if (text.EndsWith('.') && !text.EndsWith(".."))
+        {
+            issues.Add(Issue.Warning(at, "Ends with a full stop. Cards leave it out; an ellipsis (...) is fine."));
+        }
+    }
+
     private static void CheckNames(SourceConfig config, List<Issue> issues)
     {
         for (int i = 0; i < config.InspectorUsernames.Count; i++)
@@ -85,6 +94,8 @@ public static class Checker
 
             CheckText(card.Title, at + "/title", allowNewLines: false, issues);
             CheckText(card.Content, at + "/content", allowNewLines: true, issues);
+            CheckEnding(card.Title, at + "/title", issues);
+            CheckEnding(card.Content, at + "/content", issues);
 
             string key = card.Content.Trim().ToLowerInvariant();
             if (firstWithText.TryGetValue(key, out int first))
