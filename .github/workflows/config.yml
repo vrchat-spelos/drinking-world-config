@@ -1,0 +1,110 @@
+name: config
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+  TOOL: dotnet run --no-build -c Release --project src/DrinkingConfig --
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the published version is compared with, and the version counted, from history
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+
+      - run: dotnet build -c Release
+
+      - run: dotnet test -c Release --no-build
+
+      # A PR is compared with its target branch; a push with what main held before it.
+      - name: Find the published config
+        id: base
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$EVENT" = pull_request ]; then ref="origin/$BASE_REF"; else ref="$BEFORE"; fi
+          if [ -n "$ref" ] && git cat-file -e "$ref:config/drinking-world.json" 2>/dev/null; then
+            git show "$ref:config/drinking-world.json" > "$RUNNER_TEMP/base.json"
+            echo "file=$RUNNER_TEMP/base.json" >> "$GITHUB_OUTPUT"
+          else
+            echo "No earlier config to compare with."
+          fi
+
+      - name: Check the config
+        env:
+          BASE_FILE: ${{ steps.base.outputs.file }}
+        run: |
+          if [ -n "$BASE_FILE" ]; then $TOOL check --base "$BASE_FILE"; else $TOOL check; fi
+
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}drinking-world.json
+    # One publish at a time, never cut off mid-deploy. A newer push replaces a waiting one.
+    concurrency:
+      group: publish
+      cancel-in-progress: false
+    env:
+      # The last Version published by hand from the gist, before this repository took over.
+      VERSION_OFFSET: 2
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      # A run that waited behind a newer push must not publish the older config over it.
+      - name: Skip if main has moved on
+        id: current
+        run: |
+          tip=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [ "$tip" = "$GITHUB_SHA" ]; then echo "yes=true" >> "$GITHUB_OUTPUT"; else echo "main is at $tip now; skipping."; fi
+
+      - if: steps.current.outputs.yes
+        uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+
+      # Version = offset + commits on main that touched the config, so it only ever grows
+      # and a re-run publishes the same number.
+      - name: Build the world's file
+        if: steps.current.outputs.yes
+        run: |
+          version=$(( VERSION_OFFSET + $(git rev-list --count HEAD -- config/drinking-world.json) ))
+          dotnet build -c Release src/DrinkingConfig
+          $TOOL build --version "$version" --out site/drinking-world.json
+          cp schema/*.schema.json site/
+
+      - if: steps.current.outputs.yes
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - if: steps.current.outputs.yes
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: site
+
+      - if: steps.current.outputs.yes
+        id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
