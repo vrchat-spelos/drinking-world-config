@@ -17,6 +17,9 @@ This opens a local editor in your browser. With it you can:
 - search the cards
 - edit, add or retire a card
 - preview a card roughly as it looks in the world
+- see **similar cards** beside the one you're editing, so you notice when an idea is already in the deck under another title or wording
+
+Similar cards are a hint only: they never show up as a problem or fail CI. The comparison runs locally and looks at words, not meaning. If it misses a duplicate because the two cards use different words for the same thing, add those words to the synonym list in [`SimilarCards.cs`](src/DrinkingConfig/SimilarCards.cs).
 
 It checks your changes as you type, with the same rules CI uses. It only saves the file: review the diff, commit and push yourself. You need the .NET 10 SDK. Run every command from the repository root.
 

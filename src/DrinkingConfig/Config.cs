@@ -52,6 +52,16 @@ public sealed record SourceConfig(IReadOnlyList<string> InspectorUsernames, IRea
         return new SourceConfig(names, cards);
     }
 
+    /// <summary>Reads the cards of a document that may break the schema, such as an older file or a draft.</summary>
+    public static List<Card> ReadCardsLeniently(JsonElement root) =>
+        root.GetProperty("Cards").EnumerateArray()
+            .Select((card, i) => new Card(
+                i,
+                card.TryGetProperty("title", out var title) ? title.GetString() ?? "" : "",
+                card.TryGetProperty("content", out var content) ? content.GetString() ?? "" : "",
+                card.TryGetProperty("retired", out var retired) && retired.ValueKind == JsonValueKind.True))
+            .ToList();
+
     /// <summary>The source file's standard layout: what `format` and the editor write.</summary>
     public string ToSourceJson()
     {

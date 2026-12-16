@@ -64,7 +64,16 @@
   .preview .fit span { max-width: 100%; }
   #right { border-left: 1px solid var(--line); padding: 12px; display: grid; gap: 16px; align-content: start; }
   #right h3 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
-  #issues { display: grid; gap: 4px; }
+  #issues, #similar { display: grid; gap: 4px; }
+  .similar { padding: 6px 8px; border-left: 3px solid var(--line); background: #1b1b21; border-radius: 0 4px 4px 0; cursor: pointer; font-size: 13px; }
+  .similar:hover { background: #24242c; }
+  .similar.strong { border-color: var(--warning); }
+  .similar .head { display: flex; gap: 8px; align-items: baseline; }
+  .similar .head .t { flex: 1; font-weight: 600; }
+  .similar .head .id, .similar .head .tag { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .similar.strong .head .tag { color: var(--warning); }
+  .similar .c { color: var(--muted); white-space: pre-line; }
+  .similar mark { background: none; color: var(--accent); }
   .empty { color: var(--muted); font-size: 13px; }
   .banner { padding: 12px 16px; background: #3a1c1c; border-bottom: 1px solid var(--error); }
 </style>
@@ -95,6 +104,10 @@
   <section id="editor"></section>
   <aside id="right">
     <div>
+      <h3>Similar cards</h3>
+      <div id="similar"></div>
+    </div>
+    <div>
       <h3>Problems</h3>
       <div id="issues"></div>
     </div>
@@ -124,6 +137,8 @@ let selected = 0;
 let loadedCount = 0;        // cards added after this may still be removed again before saving
 let dirty = false;
 let checkTimer = 0;
+let similarTimer = 0;
+let similarRequest = 0;    // the latest request, so a slow older answer never replaces a newer one
 
 async function load() {
   const response = await fetch("/api/config");
@@ -250,6 +265,7 @@ function renderEditor() {
   const card = config.Cards[selected];
   if (!card) {
     editor.innerHTML = '<p class="empty">No card selected.</p>';
+    $("similar").replaceChildren();
     return;
   }
   editor.innerHTML = `
@@ -304,6 +320,51 @@ function updateCard(initial) {
     changed();
   }
   renderCardIssues();
+  clearTimeout(similarTimer);
+  similarTimer = setTimeout(findSimilar, initial ? 0 : 200);
+}
+
+async function findSimilar() {
+  const request = ++similarRequest;
+  const response = await fetch("/api/similar", { method: "POST", headers: HEADERS, body: JSON.stringify({ cardId: selected, config }) });
+  if (!response.ok) { return; }
+  const { similar } = await response.json();
+  if (request === similarRequest) { renderSimilar(similar); }
+}
+
+function renderSimilar(similar) {
+  const box = $("similar");
+  const card = config.Cards[selected];
+  if (!card || similar.length === 0) {
+    const typed = card && (card.title || card.content);
+    box.innerHTML = '<span class="empty"></span>';
+    box.firstElementChild.textContent = typed ? "None found." : "Cards like this one show up here as you type.";
+    return;
+  }
+  box.replaceChildren(...similar.filter((found) => config.Cards[found.cardId]).map((found) => {
+    const other = config.Cards[found.cardId];
+    const element = document.createElement("div");
+    element.className = "similar" + (found.strong ? " strong" : "");
+    element.title = "Open card " + found.cardId;
+    element.innerHTML = '<div class="head"><span class="id"></span><span class="t"></span><span class="tag"></span></div><div class="c"></div>';
+    element.querySelector(".id").textContent = "#" + found.cardId;
+    element.querySelector(".t").append(...markWords(other.title || "(no title)", found.sharedWords));
+    element.querySelector(".c").append(...markWords(other.content || "(no text)", found.sharedWords));
+    element.querySelector(".tag").textContent = [other.retired ? "retired" : "", found.strong ? "very similar" : ""].filter(Boolean).join(" · ");
+    element.onclick = () => select(found.cardId);
+    return element;
+  }));
+}
+
+// Highlights the words that matched. Splits words the way SimilarCards.cs does.
+function markWords(text, words) {
+  const wanted = new Set(words.map((word) => word.toLowerCase()));
+  return text.split(/([\p{L}\p{N}]+(?:['’]\p{L}+)*)/u).map((part) => {
+    if (!wanted.has(part.toLowerCase())) { return part; }
+    const mark = document.createElement("mark");
+    mark.textContent = part;
+    return mark;
+  });
 }
 
 function setCount(id, length, max) {

@@ -135,7 +135,9 @@ public static class Checker
         List<Card> before;
         try
         {
-            before = ReadBaseCards(baseJson);
+            // Read leniently: an older file may break rules added since.
+            using var document = JsonDocument.Parse(baseJson);
+            before = SourceConfig.ReadCardsLeniently(document.RootElement);
         }
         catch (Exception exception) when (exception is JsonException or InvalidOperationException or KeyNotFoundException)
         {
@@ -169,18 +171,5 @@ public static class Checker
             string range = after.Count - before.Count == 1 ? $"ID {before.Count}" : $"IDs {before.Count}-{after.Count - 1}";
             issues.Add(Issue.Info("/Cards", $"Added {after.Count - before.Count} card(s), {range}."));
         }
-    }
-
-    /// <summary>The published cards, read leniently: an older file may break rules added since.</summary>
-    private static List<Card> ReadBaseCards(string baseJson)
-    {
-        using var document = JsonDocument.Parse(baseJson);
-        return document.RootElement.GetProperty("Cards").EnumerateArray()
-            .Select((card, i) => new Card(
-                i,
-                card.TryGetProperty("title", out var title) ? title.GetString() ?? "" : "",
-                card.TryGetProperty("content", out var content) ? content.GetString() ?? "" : "",
-                card.TryGetProperty("retired", out var retired) && retired.ValueKind == JsonValueKind.True))
-            .ToList();
     }
 }

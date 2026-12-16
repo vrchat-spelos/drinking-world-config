@@ -46,6 +46,7 @@ public static class EditorServer
         app.MapGet("/", () => Results.Content(ReadPage(), "text/html; charset=utf-8"));
         app.MapGet("/api/config", editor.Load);
         app.MapPost("/api/check", async (HttpRequest request) => editor.CheckDraft(await ReadBody(request)));
+        app.MapPost("/api/similar", async (HttpRequest request) => FindSimilar(await ReadBody(request)));
         app.MapPut("/api/config", async (HttpRequest request) => editor.Save(await ReadBody(request)));
 
         app.Start();
@@ -78,6 +79,27 @@ public static class EditorServer
         using var stream = typeof(EditorServer).Assembly.GetManifestResourceStream("editor/index.html")!;
         using var reader = new StreamReader(stream);
         return reader.ReadToEnd();
+    }
+
+    /// <summary>Body: {"cardId": the card to compare with the rest, "config": the edited config}.</summary>
+    private static IResult FindSimilar(string body)
+    {
+        using var request = JsonDocument.Parse(body);
+        var cards = SourceConfig.ReadCardsLeniently(request.RootElement.GetProperty("config"));
+        int cardId = request.RootElement.GetProperty("cardId").GetInt32();
+        if (cardId < 0 || cardId >= cards.Count)
+        {
+            return Results.BadRequest();
+        }
+        return Results.Json(new
+        {
+            similar = SimilarCards.Find(cards, cardId).Select(found => new
+            {
+                cardId = found.Card.Id,
+                strong = found.Score >= SimilarCards.StrongScore,
+                sharedWords = found.SharedWords,
+            }),
+        });
     }
 
     private static object ToJson(IEnumerable<Issue> issues) => issues.Select(issue => new
