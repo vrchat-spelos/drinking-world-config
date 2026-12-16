@@ -1,4 +1,5 @@
 using System.Buffers;
+using System.Globalization;
 using System.Text;
 using System.Text.Encodings.Web;
 using System.Text.Json;
@@ -9,7 +10,7 @@ namespace DrinkingConfig;
 public sealed record Card(int Id, string Title, string Content, bool Retired);
 
 /// <summary>The source file, config/drinking-world.json, after it has passed the source schema.</summary>
-public sealed record SourceConfig(IReadOnlyList<string> InspectorUsernames, IReadOnlyList<Card> Cards)
+public sealed record SourceConfig(string ConfigVersion, IReadOnlyList<string> InspectorUsernames, IReadOnlyList<Card> Cards)
 {
     public const string SchemaReference = "../schema/source.schema.json";
 
@@ -39,6 +40,7 @@ public sealed record SourceConfig(IReadOnlyList<string> InspectorUsernames, IRea
     /// <summary>Reads a document that has passed the source schema.</summary>
     public static SourceConfig FromJson(JsonElement root)
     {
+        string configVersion = root.GetProperty("ConfigVersion").GetString()!;
         var names = root.GetProperty("InspectorUsernames").EnumerateArray()
             .Select(name => name.GetString()!)
             .ToList();
@@ -49,7 +51,7 @@ public sealed record SourceConfig(IReadOnlyList<string> InspectorUsernames, IRea
                 card.GetProperty("content").GetString()!,
                 card.TryGetProperty("retired", out var retired) && retired.ValueKind == JsonValueKind.True))
             .ToList();
-        return new SourceConfig(names, cards);
+        return new SourceConfig(configVersion, names, cards);
     }
 
     /// <summary>Reads the cards of a document that may break the schema, such as an older file or a draft.</summary>
@@ -62,6 +64,10 @@ public sealed record SourceConfig(IReadOnlyList<string> InspectorUsernames, IRea
                 card.TryGetProperty("retired", out var retired) && retired.ValueKind == JsonValueKind.True))
             .ToList();
 
+    /// <summary>A copy whose ConfigVersion is the date of <paramref name="now"/>.</summary>
+    public SourceConfig WithVersionFrom(DateTime now) =>
+        this with { ConfigVersion = now.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) };
+
     /// <summary>The source file's standard layout: what `format` and the editor write.</summary>
     public string ToSourceJson()
     {
@@ -70,6 +76,7 @@ public sealed record SourceConfig(IReadOnlyList<string> InspectorUsernames, IRea
         {
             writer.WriteStartObject();
             writer.WriteString("$schema", SchemaReference);
+            writer.WriteString("ConfigVersion", ConfigVersion);
             WriteNames(writer);
             writer.WriteStartArray("Cards");
             foreach (var card in Cards)
@@ -96,6 +103,7 @@ public sealed record SourceConfig(IReadOnlyList<string> InspectorUsernames, IRea
         {
             writer.WriteStartObject();
             writer.WriteNumber("Version", version);
+            writer.WriteString("ConfigVersion", ConfigVersion);
             WriteNames(writer);
             writer.WriteStartArray("Cards");
             foreach (var card in Cards)

@@ -4,10 +4,15 @@
   "title": "Drinking World config source",
   "description": "config/drinking-world.json, the file people edit. The build turns it into drinking-world.json for the world.",
   "type": "object",
-  "required": ["InspectorUsernames", "Cards"],
+  "required": ["ConfigVersion", "InspectorUsernames", "Cards"],
   "additionalProperties": false,
   "properties": {
     "$schema": { "type": "string" },
+    "ConfigVersion": {
+      "description": "The date the config last changed, as YYYY-MM-DD. The editor sets it on every save. The world shows it to players.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
     "InspectorUsernames": {
       "description": "VRChat display names that see the in-world debug panel.",
       "type": "array",

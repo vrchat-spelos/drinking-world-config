@@ -15,7 +15,7 @@ This public repository holds the Drinking World config, its schemas, the `Drinki
 - **Before finishing.**
   - Run `dotnet test`.
   - Run `dotnet run --project src/DrinkingConfig -- check` from the repository root.
-  - After any hand edit to the config, run `format`.
+  - After any hand edit to the config, set `ConfigVersion` to today's date and run `format`. The editor does both when it saves.
 - **Commits.**
   - Use Scoped Commits (`<scope>: <description>`), for example `cards: retire card 17` or `editor: show the card count`.
   - Never add co-author trailers.

@@ -23,7 +23,7 @@ Similar cards are a hint only: they never show up as a problem or fail CI. The c
 
 It checks your changes as you type, with the same rules CI uses. It only saves the file: review the diff, commit and push yourself. You need the .NET 10 SDK. Run every command from the repository root.
 
-You can also edit the JSON by hand, in any editor. Run `format` afterwards so the layout matches.
+You can also edit the JSON by hand, in any editor. Run `format` afterwards so the layout matches, and set `ConfigVersion` to today's date yourself.
 
 ### Rules
 
@@ -37,7 +37,8 @@ A card's **ID is its position** in the list, and the world syncs only the ID bet
   - In the world, both texts shrink to fit their box, so long text gets small rather than cut off.
   - The limits are a margin over the longest current card: 40 and 247 characters.
 - `InspectorUsernames` lists the VRChat display names that see the in-world debug panel.
-- Don't set `Version`: CI sets it when publishing.
+- `ConfigVersion` is the date the config last changed, such as `2026-12-16`. The world shows it to players. The editor sets it to today, in your local time, on every save.
+- Don't set `Version`: CI sets it when publishing. It tells two changes on the same day apart.
 
 ## Commands
 

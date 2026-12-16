@@ -1,5 +1,6 @@
 {
   "$schema": "../schema/source.schema.json",
+  "ConfigVersion": "2026-12-16",
   "InspectorUsernames": [
     "Spelos"
   ],

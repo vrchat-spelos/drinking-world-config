@@ -7,7 +7,7 @@ public class CheckerTests
 {
     private static string Source(params (string Title, string Content)[] cards)
     {
-        var config = new SourceConfig(["Spelos"], cards.Select((card, i) => new Card(i, card.Title, card.Content, false)).ToList());
+        var config = new SourceConfig("2026-12-16", ["Spelos"], cards.Select((card, i) => new Card(i, card.Title, card.Content, false)).ToList());
         return config.ToSourceJson();
     }
 
@@ -165,13 +165,32 @@ public class CheckerTests
     }
 
     [Fact]
-    public void The_world_file_has_the_version_no_ids_and_retired_only_when_true()
+    public void The_world_file_has_both_versions_no_ids_and_retired_only_when_true()
     {
-        var config = new SourceConfig(["Spelos"], [new Card(0, "A", "a", false), new Card(1, "B", "b", true)]);
+        var config = new SourceConfig("2026-12-16", ["Spelos"], [new Card(0, "A", "a", false), new Card(1, "B", "b", true)]);
         string json = config.ToWorldJson(7);
-        Assert.Equal("""{"Version":7,"InspectorUsernames":["Spelos"],"Cards":[{"title":"A","content":"a"},{"title":"B","content":"b","retired":true}]}""", json);
+        Assert.Equal("""{"Version":7,"ConfigVersion":"2026-12-16","InspectorUsernames":["Spelos"],"Cards":[{"title":"A","content":"a"},{"title":"B","content":"b","retired":true}]}""", json);
         using var document = JsonDocument.Parse(json);
         Assert.Empty(Schemas.Evaluate(Schemas.World, document.RootElement));
+    }
+
+    [Theory]
+    [InlineData("")]
+    [InlineData("16.12.2026")]
+    [InlineData("v2026-12-16")]
+    public void A_config_version_that_is_not_a_date_is_an_error(string configVersion)
+    {
+        string json = Edit(Source(("A", "a")), root => root["ConfigVersion"] = configVersion);
+        Assert.Contains(Checker.Check(json).Issues, issue => issue.Severity == Severity.Error && issue.Location == "/ConfigVersion");
+    }
+
+    [Fact]
+    public void Saving_sets_the_config_version_to_the_date_and_keeps_the_rest()
+    {
+        var before = Checker.Check(Source(("A", "a"))).Config!;
+        var after = before.WithVersionFrom(new DateTime(2027, 1, 5, 23, 59, 0));
+        Assert.Equal("2027-01-05", after.ConfigVersion);
+        Assert.Equal(before.ToSourceJson().Replace("2026-12-16", "2027-01-05"), after.ToSourceJson());
     }
 
     [Fact]

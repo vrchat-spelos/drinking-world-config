@@ -129,7 +129,7 @@
 const $ = (id) => document.getElementById(id);
 const HEADERS = { "Content-Type": "application/json", "X-Drinking-Config": "1" };
 
-let config = null;          // { $schema, InspectorUsernames, Cards }
+let config = null;          // { $schema, ConfigVersion, InspectorUsernames, Cards }
 let hash = "";              // the file's hash when loaded, so a save never overwrites someone else's change
 let limits = { title: 60, content: 400 };
 let issues = [];
@@ -195,9 +195,10 @@ async function save() {
   if (data.issues) { issues = data.issues; }
   if (data.saved) {
     hash = data.hash;
+    config.ConfigVersion = data.configVersion;
     loadedCount = config.Cards.length;
     const errors = issues.filter((i) => i.severity === "error").length;
-    setDirty(false, errors ? "Saved, with " + errors + " error(s) CI will reject" : "Saved");
+    setDirty(false, errors ? "Saved, with " + errors + " error(s) CI will reject" : "Saved as v" + data.configVersion);
     if (errors) { $("status").className = "bad"; }
   } else {
     $("status").className = "bad";

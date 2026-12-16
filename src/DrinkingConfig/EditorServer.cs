@@ -171,9 +171,10 @@ public static class EditorServer
                     return Results.Json(new { saved = false, reason = "The file changed on disk since it was loaded. Reload to see the change; your edits here would be lost." },
                         statusCode: StatusCodes.Status409Conflict);
                 }
-                string text = result.Config.ToSourceJson();
+                var config = result.Config.WithVersionFrom(DateTime.Now);
+                string text = config.ToSourceJson();
                 File.WriteAllText(path, text);
-                return Results.Json(new { saved = true, hash = Hash(text), issues = ToJson(result.Issues) });
+                return Results.Json(new { saved = true, hash = Hash(text), configVersion = config.ConfigVersion, issues = ToJson(result.Issues) });
             }
         }
 
